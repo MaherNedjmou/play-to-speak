@@ -1,8 +1,12 @@
-import React from 'react'
+import ContactBanner from "../sections/ContactBanner"
+import ContactForm from "../sections/ContactForm"
 
 const page = () => {
   return (
-    <div className='text-3xl'>Contact Page</div>
+    <section>
+      <ContactBanner />
+      <ContactForm />
+    </section>
   )
 }
 

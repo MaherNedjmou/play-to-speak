@@ -60,9 +60,9 @@ export default function Footer() {
               Contact Us
             </h3>
             <div className="space-y-3 text-slate-100">
-              <p>📧 info@speechhearing.com</p>
+              <p>📧 playtolearn@gmail.com</p>
               <p>📞 +1 (123) 123-4567</p>
-              <p>🕒 Mon-Fri: 9:00 AM - 6:00 PM</p>
+              <p>🕒 Sat-Thu: 9:00 AM - 6:00 PM</p>
             </div>
           </div>
         </div>
@@ -73,7 +73,7 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-6">
           <p className="text-sm text-amber-100">
-            © 2025 Speech & Hearing Platform. All rights reserved.
+            © 2025 ألعب لأتعلم Platform. All rights reserved.
           </p>
 
           {/* Scroll to Top */}

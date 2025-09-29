@@ -1,8 +1,12 @@
-import React from 'react'
+import AboutBanner from "../sections/AboutBanner"
+import Why from "../sections/Why"
 
 const page = () => {
   return (
-    <div className='text-3xl'>About Page</div>
+    <section>
+      <AboutBanner />
+      <Why />
+    </section>
   )
 }
 

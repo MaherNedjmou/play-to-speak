@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useState, useEffect } from 'react'
 import { usePathname } from 'next/navigation'
+import logo from '../../public/logo.png'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -42,9 +43,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <div className="text-2xl font-bold text-amber-600">
-              LOGO
-            </div>
+            <img src={logo.src} alt="Logo" className="h-16 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}

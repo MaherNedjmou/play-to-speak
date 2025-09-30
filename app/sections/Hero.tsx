@@ -1,4 +1,5 @@
 import hero_kids from '../../public/hero_kids.png'
+import Link from 'next/link';
 
 const Hero = () => {
   const whatWeTreat = [
@@ -44,7 +45,7 @@ const Hero = () => {
         <button
           className='mt-6 px-6 py-3 bg-amber-500 text-white rounded hover:bg-amber-600 hover:cursor-pointer transition'
         >
-          Schedule Evaluation
+          <Link href="/register">Register Now</Link>
         </button>
       </section>
 

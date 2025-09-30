@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({
@@ -20,36 +22,16 @@ export default function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <a
-                  href="/"
-                  className="hover:text-amber-300 transition-colors"
-                >
-                  Home
-                </a>
+                <Link href="/" className="hover:text-amber-300 transition-colors">Home</Link>
               </li>
               <li>
-                <a
-                  href="/about"
-                  className="hover:text-amber-300 transition-colors"
-                >
-                  About Us
-                </a>
+                <Link href="/about" className="hover:text-amber-300 transition-colors">About Us</Link>
               </li>
               <li>
-                <a
-                  href="/game"
-                  className="hover:text-amber-300 transition-colors"
-                >
-                  Learning Games
-                </a>
+                <Link href="/games" className="hover:text-amber-300 transition-colors">Games</Link>
               </li>
               <li>
-                <a
-                  href="/contact"
-                  className="hover:text-amber-300 transition-colors"
-                >
-                  Contact Us
-                </a>
+                <Link href="/contact" className="hover:text-amber-300 transition-colors">Contact Us</Link>
               </li>
             </ul>
           </div>

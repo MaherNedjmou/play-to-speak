@@ -35,7 +35,7 @@ const Section = () => {
 
           {/* Button */}
           <button className="mt-10 px-8 py-3 bg-amber-500 text-white rounded-lg hover:bg-amber-600 hover:cursor-pointer transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 font-medium">
-            <Link href="/about">Learn </Link>
+            <Link href="/about">Read More</Link>
           </button>
         </div>
       </section>

@@ -13,18 +13,14 @@ export default function Navbar() {
   const navLinks = [
     { href: '/', label: 'Home' },
     { href: '/about', label: 'About' },
-    { href: '/game', label: 'Game' },
+    { href: '/games', label: 'Games' },
     { href: '/contact', label: 'Contact' },
   ]
 
   // Add scroll listener
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 0) {
-        setIsScrolled(true)
-      } else {
-        setIsScrolled(false)
-      }
+      setIsScrolled(window.scrollY > 0)
     }
 
     window.addEventListener('scroll', handleScroll)
@@ -37,9 +33,7 @@ export default function Navbar() {
         isScrolled ? 'shadow-md' : 'shadow-none'
       }`}
     >
-      {/* Centered container */}
       <div className="mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Flex row with space between logo & links */}
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center">
@@ -61,6 +55,22 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+
+            {/* Auth Buttons */}
+            <div className="flex gap-3 ml-6">
+              <Link
+                href="/register"
+                className="px-4 py-2 bg-amber-500 text-white rounded-lg font-medium hover:bg-amber-600 transition"
+              >
+                Register
+              </Link>
+              <Link
+                href="/login"
+                className="px-4 py-2 border border-amber-500 text-amber-500 rounded-lg font-medium hover:bg-amber-50 transition"
+              >
+                Login
+              </Link>
+            </div>
           </div>
 
           {/* Mobile menu button */}
@@ -113,6 +123,24 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+
+              {/* Mobile Auth Buttons */}
+              <div className="mt-4 flex flex-col gap-2">
+                <Link
+                  href="/register"
+                  className="block text-center px-4 py-2 bg-amber-500 text-white rounded-lg font-medium hover:bg-amber-600 transition"
+                  onClick={() => setIsOpen(false)}
+                >
+                  Register
+                </Link>
+                <Link
+                  href="/login"
+                  className="block text-center px-4 py-2 border border-amber-500 text-amber-500 rounded-lg font-medium hover:bg-amber-50 transition"
+                  onClick={() => setIsOpen(false)}
+                >
+                  Login
+                </Link>
+              </div>
             </div>
           </div>
         )}

@@ -156,7 +156,7 @@ const RegisterForm = () => {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full md:w-auto px-8 py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 transition"
+                  className="w-full md:w-auto px-8 py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 hover:cursor-pointer transition"
                 >
                   Submit Registration
                 </button>

@@ -48,7 +48,7 @@ const Testimonials = () => {
             {/* Left Arrow */}
             <button
               onClick={handlePrev}
-              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 transition shadow-md'
+              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-amber-400 hover:cursor-pointer transition shadow-md'
               aria-label='Previous testimonial'
             >
               <span className='text-3xl text-gray-600 leading-none'>‹</span>
@@ -72,7 +72,7 @@ const Testimonials = () => {
             {/* Right Arrow */}
             <button
               onClick={handleNext}
-              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 transition shadow-md'
+              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-amber-400 hover:cursor-pointer transition shadow-md'
               aria-label='Next testimonial'
             >
               <span className='text-3xl text-gray-600 leading-none'>›</span>

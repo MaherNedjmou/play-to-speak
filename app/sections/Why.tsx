@@ -1,4 +1,4 @@
-import banner_arabic from '../../public/banner_arabic.png';
+import puzzle_banner from '../../public/puzzle_banner.png';
 const Why = () => {
   return (
     <>
@@ -106,7 +106,7 @@ const Why = () => {
               <section
         className="relative py-20 px-4 overflow-hidden"
         style={{
-          backgroundImage: `url(${banner_arabic.src})`,
+          backgroundImage: `url(${puzzle_banner.src})`,
           backgroundSize: "cover",
           backgroundAttachment: "fixed",
           backgroundPosition: "center",

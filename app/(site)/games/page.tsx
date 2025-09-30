@@ -1,5 +1,5 @@
-import GamesBanner from "../sections/GamesBanner"
-import GamesSection from "../sections/GamesSection"
+import GamesBanner from "../../sections/GamesBanner"
+import GamesSection from "../../sections/GamesSection"
 
 const page = () => {
   return (

@@ -1,9 +1,9 @@
-import LoginForm from "../sections/LoginForm"
+import RegisterForm from "../../sections/RegisterForm"
 
 const page = () => {
   return (
     <section>
-      <LoginForm />
+      <RegisterForm />
     </section>
   )
 }

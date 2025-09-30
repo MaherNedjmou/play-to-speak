@@ -1,5 +1,5 @@
-import ContactBanner from "../sections/ContactBanner"
-import ContactForm from "../sections/ContactForm"
+import ContactBanner from "../../sections/ContactBanner"
+import ContactForm from "../../sections/ContactForm"
 
 const page = () => {
   return (

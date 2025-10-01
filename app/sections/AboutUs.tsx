@@ -8,15 +8,15 @@ const Section = () => {
       <section className="bg-gray-50 py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           {/* Title */}
-          <h1 className="text-4xl font-bold text-amber-500 mb-12 relative inline-block">
+          <h1 className="text-4xl font-bold text-orange-500 mb-12 relative inline-block">
             About Us
-            <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-amber-600 rounded-full"></div>
+            <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-orange-600 rounded-full"></div>
           </h1>
 
           {/* Content */}
           <div className="space-y-6 text-gray-700 leading-relaxed">
             <p className="text-lg">
-                "ألعب لأتعلم" Center is a specialized institute for speech and language
+                "ألعب لأتكلم" Center is a specialized institute for speech and language
                 therapy, dedicated to helping children develop communication
                 skills and strengthen their confidence. Our approach combines
                 individual and group programs designed by expert specialists,
@@ -34,7 +34,7 @@ const Section = () => {
           </div>
 
           {/* Button */}
-          <button className="mt-10 px-8 py-3 bg-amber-500 text-white rounded-lg hover:bg-amber-600 hover:cursor-pointer transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 font-medium">
+          <button className="mt-10 px-8 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full hover:from-orange-500 hover:to-orange-600 hover:cursor-pointer transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 font-semibold">
             <Link href="/about">Read More</Link>
           </button>
         </div>
@@ -51,7 +51,7 @@ const Section = () => {
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-amber-900/40 via-amber-800/30 to-amber-900/40"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-800/50 via-slate-700/40 to-slate-800/50"></div>
 
         <div className="relative z-10 max-w-7xl mx-auto">
           {/* Stats */}
@@ -63,7 +63,7 @@ const Section = () => {
               { number: "2K+", label: "Children Helped" },
             ].map((stat, index) => (
               <div key={index} className="flex justify-center">
-                <div className="bg-amber-500 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
+                <div className="bg-teal-500 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
                   <div className="transform -rotate-45 text-center">
                     <div className="text-2xl font-bold mb-1">{stat.number}</div>
                     <div className="text-2xs font-semibold leading-tight ">{stat.label}</div>
@@ -76,7 +76,7 @@ const Section = () => {
           {/* Vision and Mission Cards */}
           <div className="grid md:grid-cols-2 gap-8">
             {/* Vision Card */}
-            <div className="bg-amber-500 hover:bg-amber-600 transition-colors text-white rounded-2xl p-8 shadow-2xl relative">
+            <div className="bg-gradient-to-br from-orange-400 to-orange-500 hover:from-cyan-400 hover:to-teal-600 transition-all text-white rounded-2xl p-8 shadow-2xl relative">
               <div className="absolute -top-8 left-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
                 <span className="text-3xl">🔭</span>
               </div>
@@ -88,7 +88,7 @@ const Section = () => {
             </div>
 
             {/* Mission Card */}
-            <div className="bg-amber-500 hover:bg-amber-600 text-white rounded-2xl p-8 shadow-2xl relative">
+            <div className="bg-gradient-to-br from-orange-400 to-orange-500 hover:from-cyan-400 hover:to-teal-600 transition-all text-white rounded-2xl p-8 shadow-2xl relative">
               <div className="absolute -top-8 left-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
                 <span className="text-3xl">🎯</span>
               </div>

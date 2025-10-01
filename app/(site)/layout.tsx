@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ألعب لأتعلم",
+  title: "ألعب لأتكلم",
   description: "A fun and interactive platform to help kids learn speech and hearing skills",
   icons: {
     icon: "/logo_mini.png",

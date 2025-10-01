@@ -20,7 +20,7 @@ const AdminSidebar = () => {
       {/* Mobile Menu Button */}
       <button
         onClick={toggleSidebar}
-        className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-amber-500 text-white rounded-lg shadow-lg hover:bg-amber-600 transition"
+        className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-teal-500 text-white rounded-lg shadow-lg hover:bg-teal-600 transition"
         aria-label="Toggle menu"
       >
         {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -38,7 +38,7 @@ const AdminSidebar = () => {
       <aside
         className={`
           fixed lg:static inset-y-0 left-0 z-40
-          w-64 bg-gradient-to-b from-amber-50 to-amber-100 
+          w-64 bg-gradient-to-b from-cyan-50 to-cyan-100 
           h-screen shadow-2xl flex flex-col p-6
           transform transition-transform duration-300 ease-in-out
           ${isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
@@ -46,7 +46,7 @@ const AdminSidebar = () => {
       >
         {/* Logo / Title */}
         <div className="mb-10">
-          <h2 className="text-2xl font-bold text-amber-600 mb-2">
+          <h2 className="text-2xl font-bold text-orange-600 mb-2">
             Admin Panel
           </h2>
         </div>
@@ -56,7 +56,7 @@ const AdminSidebar = () => {
           <Link
             href="/admin"
             onClick={closeSidebar}
-            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-amber-200 hover:text-amber-700 transition font-medium group"
+            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-teal-200 hover:text-black transition font-medium group"
           >
             <Home className="w-5 h-5 group-hover:scale-110 transition-transform" />
             <span>Home</span>
@@ -64,7 +64,7 @@ const AdminSidebar = () => {
           <Link
             href="/admin/kids"
             onClick={closeSidebar}
-            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-amber-200 hover:text-amber-700 transition font-medium group"
+            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-teal-200 hover:text-black transition font-medium group"
           >
             <Users className="w-5 h-5 group-hover:scale-110 transition-transform" />
             <span>Manage Kids</span>
@@ -72,7 +72,7 @@ const AdminSidebar = () => {
           <Link
             href="/admin/reports"
             onClick={closeSidebar}
-            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-amber-200 hover:text-amber-700 transition font-medium group"
+            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-teal-200 hover:text-black transition font-medium group"
           >
             <FileText className="w-5 h-5 group-hover:scale-110 transition-transform" />
             <span>Reports</span>
@@ -86,7 +86,7 @@ const AdminSidebar = () => {
         <Link
           href="/login"
           onClick={closeSidebar}
-          className="flex items-center justify-center gap-2 px-4 py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 transition shadow-md hover:shadow-lg"
+          className="flex items-center justify-center gap-2 px-4 py-3 bg-orange-400 text-white font-semibold rounded-lg hover:bg-orange-500 transition shadow-md hover:shadow-lg"
         >
           <LogOut className="w-5 h-5" />
           <span>Logout</span>

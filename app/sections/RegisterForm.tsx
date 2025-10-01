@@ -33,15 +33,15 @@ const RegisterForm = () => {
     <section className="bg-gray-50 py-20 px-4">
       <div className="max-w-7xl mx-auto">
         {/* Title */}
-        <h2 className="text-3xl font-bold text-amber-500 text-center mb-12">
+        <h2 className="text-3xl font-bold text-orange-500 text-center mb-12">
           Register Your Child
         </h2>
 
-        <div className="bg-amber-50 rounded-2xl shadow-lg p-8 md:p-12">
+        <div className="bg-cyan-50 rounded-2xl shadow-lg p-8 md:p-12">
           <div className="grid md:grid-cols-2 gap-12">
             {/* Info Column */}
             <div>
-              <h3 className="text-2xl md:text-3xl font-bold text-amber-500 mb-6">
+              <h3 className="text-2xl md:text-3xl font-bold text-teal-500 mb-6">
                 Registration
               </h3>
               <p className="text-gray-700 leading-relaxed mb-6">
@@ -64,7 +64,7 @@ const RegisterForm = () => {
                     placeholder="Parent First Name"
                     value={formData.parentFirstName}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                    className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     required
                   />
                   <input
@@ -73,7 +73,7 @@ const RegisterForm = () => {
                     placeholder="Parent Last Name"
                     value={formData.parentLastName}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                    className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     required
                   />
                 </div>
@@ -85,7 +85,7 @@ const RegisterForm = () => {
                   placeholder="Parent Email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   required
                 />
 
@@ -96,7 +96,7 @@ const RegisterForm = () => {
                   placeholder="Parent Phone"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   required
                 />
 
@@ -107,7 +107,7 @@ const RegisterForm = () => {
                   placeholder="Child Name"
                   value={formData.childName}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   required
                 />
 
@@ -117,7 +117,7 @@ const RegisterForm = () => {
                   placeholder="Child Age"
                   value={formData.childAge}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   required
                 />
 
@@ -126,7 +126,7 @@ const RegisterForm = () => {
                   name="condition"
                   value={formData.condition}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   required
                 >
                   <option value="">Select Child Condition</option>
@@ -156,7 +156,7 @@ const RegisterForm = () => {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full md:w-auto px-8 py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 hover:cursor-pointer transition"
+                  className=" px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
                 >
                   Submit Registration
                 </button>
@@ -165,7 +165,7 @@ const RegisterForm = () => {
                 Already registered?{" "}
                 <a
                   href="/login"
-                  className="text-amber-500 font-semibold hover:underline"
+                  className="text-orange-500 font-semibold hover:underline"
                 >
                   Log in here
                 </a>

@@ -30,21 +30,21 @@ const ContactForm = () => {
     <section className='bg-gray-50 py-20 px-4'>
       <div className='max-w-7xl mx-auto'>
         {/* Title */}
-        <h2 className='text-3xl font-bold text-amber-500 text-center mb-12'>
-          Contact ألعب لأتعلم
+        <h2 className='text-3xl font-bold text-orange-500 text-center mb-12'>
+          Contact ألعب لأتكلم
         </h2>
 
         {/* Contact Section */}
-        <div className='bg-amber-50 rounded-2xl shadow-lg p-8 md:p-12'>
+        <div className='bg-cyan-50 rounded-2xl shadow-lg p-8 md:p-12'>
           <div className='grid md:grid-cols-2 gap-12'>
             {/* Left Column - Contact Info */}
             <div>
               <p className='text-gray-700 text-2sm mb-2'>We’re here for you</p>
-              <h3 className='text-3xl md:text-4xl font-bold text-amber-500 mb-6'>
+              <h3 className='text-3xl md:text-4xl font-bold text-teal-500 mb-6'>
                 Get In Touch
               </h3>
               <p className='text-gray-700 leading-relaxed mb-6'>
-                At <span className='font-semibold'>ألعب لأتعلم</span>, we believe every child deserves the chance 
+                At <span className='font-semibold'>ألعب لأتكلم</span>, we believe every child deserves the chance 
                 to express themselves and grow with confidence.  
                 If you have questions about our therapy sessions, want to learn more 
                 about our programs, or wish to schedule an evaluation — we’d love to hear from you.
@@ -65,7 +65,7 @@ const ContactForm = () => {
                     placeholder='First Name'
                     value={formData.firstName}
                     onChange={handleChange}
-                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent'
+                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
                     required
                   />
                   <input
@@ -74,7 +74,7 @@ const ContactForm = () => {
                     placeholder='Last Name'
                     value={formData.lastName}
                     onChange={handleChange}
-                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent'
+                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
                     required
                   />
                 </div>
@@ -86,7 +86,7 @@ const ContactForm = () => {
                   placeholder='Email'
                   value={formData.email}
                   onChange={handleChange}
-                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent'
+                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
                   required
                 />
 
@@ -97,7 +97,7 @@ const ContactForm = () => {
                   placeholder='Phone'
                   value={formData.phone}
                   onChange={handleChange}
-                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent'
+                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
                   required
                 />
 
@@ -108,14 +108,14 @@ const ContactForm = () => {
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 resize-none'
+                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 resize-none'
                   required
                 ></textarea>
 
                 {/* Submit Button */}
                 <button
                   type='submit'
-                  className='w-full md:w-auto px-8 py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 hover:cursor-pointer transition'
+                  className=" px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
                 >
                   Send Message
                 </button>

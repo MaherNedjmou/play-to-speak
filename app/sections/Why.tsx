@@ -6,14 +6,14 @@ const Why = () => {
         <section className="bg-gray-50 py-20 px-4">
             <div className="max-w-4xl mx-auto text-center">
             {/* Title */}
-            <h1 className="text-4xl font-bold text-amber-500 mb-12 relative inline-block">
-                About ألعب لأتعلم
+            <h1 className="text-4xl font-bold text-orange-500 mb-12 relative inline-block">
+                About ألعب لأتكلم
             </h1>
 
             {/* Content */}
             <div className="space-y-6 text-gray-700 leading-relaxed">
                 <p className="text-base">
-                <span className="font-semibold">ألعب لأتعلم</span> was founded with one clear mission:
+                <span className="font-semibold">ألعب لأتكلم</span> was founded with one clear mission:
                 to help every child express themselves and find their voice. We believe
                 that therapy is most effective when it is playful, enjoyable, and
                 engaging.
@@ -38,12 +38,12 @@ const Why = () => {
         <section className="bg-gray-50 py-20 px-4">
             <div className="max-w-7xl mx-auto">
                 {/* Title */}
-                <h2 className="text-4xl font-bold text-amber-500 text-center mb-12">
-                Why Choose ألعب لأتعلم?
+                <h2 className="text-4xl font-bold text-orange-500 text-center mb-12">
+                Why Choose ألعب لأتكلم?
                 </h2>
 
                 {/* Content Box */}
-                <div className="bg-gradient-to-r from-amber-600 to-amber-500 rounded-2xl shadow-2xl p-8 md:p-12 relative overflow-hidden">
+                <div className="bg-gradient-to-r from-teal-400 to-cyan-600 rounded-2xl shadow-2xl p-8 md:p-12 relative overflow-hidden">
                     <h3 className="text-3xl font-bold text-white text-center mb-10">
                         Why Choose Us
                     </h3>
@@ -53,23 +53,23 @@ const Why = () => {
                         {/* Left Column */}
                         <div className="space-y-4">
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Play-based therapy that makes learning fun and engaging</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Tailored programs for every child’s unique needs</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Specialized care for children with speech and language delays</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Support for children with autism, Down syndrome, and other challenges</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Evidence-based methods combined with creativity and care</p>
                             </div>
                             </div>
@@ -77,23 +77,23 @@ const Why = () => {
                             {/* Right Column */}
                             <div className="space-y-4">
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Experienced and passionate therapists</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">A warm, safe, and child-friendly environment</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Family-centered approach — parents are part of the journey</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Flexible scheduling that adapts to family life</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-green-400 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Building confidence, communication, and independence</p>
                             </div>
                         </div>
@@ -102,8 +102,8 @@ const Why = () => {
             </div>
         </section>
 
-        {/*Principals Section */}
-              <section
+        {/* Stats and Vision/Mission Section */}
+      <section
         className="relative py-20 px-4 overflow-hidden"
         style={{
           backgroundImage: `url(${puzzle_banner.src})`,
@@ -113,7 +113,7 @@ const Why = () => {
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-amber-900/40 via-amber-800/30 to-amber-900/40"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-800/50 via-slate-700/40 to-slate-800/50"></div>
 
         <div className="relative z-10 max-w-7xl mx-auto">
           {/* Stats */}
@@ -125,7 +125,7 @@ const Why = () => {
               { number: "2K+", label: "Children Helped" },
             ].map((stat, index) => (
               <div key={index} className="flex justify-center">
-                <div className="bg-amber-500 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
+                <div className="bg-teal-400 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
                   <div className="transform -rotate-45 text-center">
                     <div className="text-2xl font-bold mb-1">{stat.number}</div>
                     <div className="text-2xs font-semibold leading-tight ">{stat.label}</div>
@@ -138,7 +138,7 @@ const Why = () => {
           {/* Vision and Mission Cards */}
           <div className="grid md:grid-cols-2 gap-8">
             {/* Vision Card */}
-            <div className="bg-amber-500 hover:bg-amber-600 transition-colors text-white rounded-2xl p-8 shadow-2xl relative">
+            <div className="bg-gradient-to-br from-orange-400 to-orange-500 hover:from-cyan-400 hover:to-teal-600 transition-all text-white rounded-2xl p-8 shadow-2xl relative">
               <div className="absolute -top-8 left-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
                 <span className="text-3xl">🔭</span>
               </div>
@@ -150,7 +150,7 @@ const Why = () => {
             </div>
 
             {/* Mission Card */}
-            <div className="bg-amber-500 hover:bg-amber-600 text-white rounded-2xl p-8 shadow-2xl relative">
+            <div className="bg-gradient-to-br from-orange-400 to-orange-500 hover:from-cyan-400 hover:to-teal-600 transition-all text-white rounded-2xl p-8 shadow-2xl relative">
               <div className="absolute -top-8 left-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
                 <span className="text-3xl">🎯</span>
               </div>

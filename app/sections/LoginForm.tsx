@@ -55,21 +55,21 @@ const LoginForm = () => {
     <section className="bg-gray-50 py-20 px-4">
       <div className="max-w-7xl mx-auto">
         {/* Title */}
-        <h2 className="text-3xl font-bold text-amber-500 text-center mb-12">
+        <h2 className="text-3xl font-bold text-orange-500 text-center mb-12">
           Child Login
         </h2>
 
-        <div className="bg-amber-50 rounded-2xl shadow-lg p-8 md:p-12">
+        <div className="bg-cyan-50 rounded-2xl shadow-lg p-8 md:p-12">
           <div className="grid md:grid-cols-2 gap-12">
             {/* Info Column */}
             <div>
-              <h3 className="text-2xl md:text-3xl font-bold text-amber-500 mb-6">
+              <h3 className="text-2xl md:text-3xl font-bold text-teal-500 mb-6">
                 Welcome Back
               </h3>
               <p className="text-gray-700 leading-relaxed mb-6">
                 Please log in using the credentials provided to you by{" "}
-                <span className="font-semibold">ألعب لأتعلم</span>. <br /> 
-                If you don't have an account yet, please <span><Link href="/register" className="font-semibold text-amber-500 hover:underline">Register</Link></span> first.
+                <span className="font-semibold">ألعب لأتكلم</span>. <br /> 
+                If you don't have an account yet, please <span><Link href="/register" className="font-semibold text-orange-500 hover:underline">Register</Link></span> first.
               </p>
               <p className="text-gray-800 font-semibold">
                 Forgot your password? Contact our support team.
@@ -85,7 +85,7 @@ const LoginForm = () => {
                   placeholder="Email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   required
                 />
 
@@ -96,7 +96,7 @@ const LoginForm = () => {
                     placeholder="Password"
                     value={formData.password}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 pr-12 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                    className="w-full px-4 py-3 pr-12 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     required
                   />
                   <button
@@ -112,7 +112,7 @@ const LoginForm = () => {
 
                 <button
                   type="submit"
-                  className="w-full md:w-auto px-8 py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 hover:cursor-pointer transition"
+                  className=" px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
                 >
                   Login
                 </button>

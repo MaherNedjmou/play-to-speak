@@ -42,16 +42,17 @@ const Hero = () => {
       <section className='relative flex flex-col items-center justify-start min-h-screen text-center p-4 pt-16 pb-32' style={{ backgroundImage: `url(${hero_kids.src})`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
         <h1 className='text-4xl lg:text-6xl font-bold mb-4 text-gray-800'>Helping Every Child Find Their Voice</h1>
         <p className='text-lg mb-8 text-gray-600'>Fun and effective therapy sessions, based on the latest scientific methods</p>
-        <button
-          className='mt-6 px-6 py-3 bg-amber-500 text-white rounded hover:bg-amber-600 hover:cursor-pointer transition'
+        <Link
+          href="/register"
+          className="block text-center px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
         >
-          <Link href="/register">Register Now</Link>
-        </button>
+          Register Now
+        </Link>
       </section>
 
       {/* What We Treat */}
       <section className='relative -mt-0 z-10'>
-        <div className='bg-amber-500 pt-18 pb-4'>
+        <div className='bg-teal-500 pt-18 pb-4'>
           <div className='max-w-7xl mx-auto px-4 -mt-32'>
             <div className='grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 lg:gap-6'>
               {whatWeTreat.map((condition, index) => (
@@ -62,7 +63,7 @@ const Hero = () => {
                   <div className='text-3xl lg:text-4xl mb-2 transform group-hover:scale-110 transition-transform duration-300'>
                     {condition.icon}
                   </div>
-                  <h3 className='text-[1rem] lg:text-xs font-semibold text-gray-700 text-center leading-tight group-hover:text-amber-600 transition-colors'>
+                  <h3 className='text-[1rem] lg:text-xs font-semibold text-gray-700 text-center leading-tight group-hover:text-teal-500 transition-colors'>
                     {condition.title}
                   </h3>
                 </div>

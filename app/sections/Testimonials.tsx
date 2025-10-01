@@ -37,7 +37,7 @@ const Testimonials = () => {
     <section className='bg-gray-50 py-20 px-4'>
       <div className='max-w-7xl mx-auto'>
         {/* Title */}
-        <h2 className='text-4xl font-bold text-amber-500 mb-12'>
+        <h2 className='text-4xl font-bold text-orange-500 mb-12'>
           TESTIMONIALS
         </h2>
 
@@ -48,7 +48,7 @@ const Testimonials = () => {
             {/* Left Arrow */}
             <button
               onClick={handlePrev}
-              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-amber-400 hover:cursor-pointer transition shadow-md'
+              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-teal-400 hover:cursor-pointer transition shadow-md'
               aria-label='Previous testimonial'
             >
               <span className='text-3xl text-gray-600 leading-none'>‹</span>
@@ -72,7 +72,7 @@ const Testimonials = () => {
             {/* Right Arrow */}
             <button
               onClick={handleNext}
-              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-amber-400 hover:cursor-pointer transition shadow-md'
+              className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-teal-400 hover:cursor-pointer transition shadow-md'
               aria-label='Next testimonial'
             >
               <span className='text-3xl text-gray-600 leading-none'>›</span>
@@ -80,7 +80,7 @@ const Testimonials = () => {
           </div>
 
           {/* Right Column - Logo */}
-          <div className='flex items-center justify-center min-h-[200px]'>
+          <div className='flex items-center justify-center'>
             <Image src={logo} alt='QISH Logo' className='max-h-48 object-contain' />
           </div>
         </div>

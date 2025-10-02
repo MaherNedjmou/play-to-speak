@@ -52,7 +52,7 @@ const Hero = () => {
 
       {/* What We Treat */}
       <section className='relative -mt-0 z-10'>
-        <div className='bg-teal-500 pt-18 pb-4'>
+        <div className='bg-teal-300 pt-18 pb-4'>
           <div className='max-w-7xl mx-auto px-4 -mt-32'>
             <div className='grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 lg:gap-6'>
               {whatWeTreat.map((condition, index) => (

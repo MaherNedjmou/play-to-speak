@@ -5,22 +5,22 @@ import { Gamepad2, Mic, Brain, BookOpen, Palette } from "lucide-react"
 
 const gameCategories = [
   {
-    icon: <Mic className="w-8 h-8 text-cyan-500" />,
+    icon: <Mic className="w-8 h-8 text-teal-400" />,
     title: "Speech Games",
     desc: "Fun exercises that help children improve their pronunciation and speaking skills."
   },
   {
-    icon: <Brain className="w-8 h-8 text-cyan-500" />,
+    icon: <Brain className="w-8 h-8 text-teal-400" />,
     title: "Memory & Thinking",
     desc: "Boosts focus, memory, and problem-solving in playful ways."
   },
   {
-    icon: <BookOpen className="w-8 h-8 text-cyan-500" />,
+    icon: <BookOpen className="w-8 h-8 text-teal-400" />,
     title: "Language Games",
     desc: "Interactive activities that build vocabulary and language understanding."
   },
   {
-    icon: <Palette className="w-8 h-8 text-cyan-500" />,
+    icon: <Palette className="w-8 h-8 text-teal-400" />,
     title: "Creative Play",
     desc: "Encourages expression through drawing, music, and storytelling."
   }
@@ -47,7 +47,7 @@ const GamesSection = () => {
               className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition"
             >
               <div className="flex justify-center mb-4">{game.icon}</div>
-              <h3 className="text-lg font-semibold text-teal-500 mb-2">{game.title}</h3>
+              <h3 className="text-lg font-semibold text-teal-400 mb-2">{game.title}</h3>
               <p className="text-gray-600 text-sm">{game.desc}</p>
             </div>
           ))}

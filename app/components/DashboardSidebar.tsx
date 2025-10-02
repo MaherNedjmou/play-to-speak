@@ -2,10 +2,13 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import { Home, Gamepad2, User, LogOut, Menu, X } from "lucide-react";
+import logo from '../../public/logo.png';
 
 const DashboardSidebar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
 
   const toggleSidebar = () => {
     setIsOpen(!isOpen);
@@ -15,12 +18,18 @@ const DashboardSidebar = () => {
     setIsOpen(false);
   };
 
+  const navLinks = [
+    { href: "/dashboard", label: "Home", icon: Home },
+    { href: "/dashboard/games", label: "Games", icon: Gamepad2 },
+    { href: "/dashboard/profile", label: "Profile", icon: User },
+  ];
+
   return (
     <>
       {/* Mobile Menu Button */}
       <button
         onClick={toggleSidebar}
-        className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-teal-500 text-white rounded-lg shadow-lg hover:bg-teal-600 transition"
+        className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-cyan-500 text-white rounded-lg shadow-lg hover:bg-cyan-600 transition"
         aria-label="Toggle menu"
       >
         {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -37,8 +46,8 @@ const DashboardSidebar = () => {
       {/* Sidebar */}
       <aside
         className={`
-          fixed lg:static inset-y-0 left-0 z-40
-          w-64 bg-gradient-to-b from-cyan-50 to-cyan-100 
+          fixed  inset-y-0 left-0 z-40
+          w-64 bg-gradient-to-b from-teal-200 to-teal-400 
           h-screen shadow-2xl flex flex-col p-6
           transform transition-transform duration-300 ease-in-out
           ${isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
@@ -46,37 +55,35 @@ const DashboardSidebar = () => {
       >
         {/* Logo / Title */}
         <div className="mb-10">
-          <h2 className="text-2xl font-bold text-orange-600 mb-2">
-            Kid Dashboard
-          </h2>
+          <img src={logo.src} alt="Logo" className="w-20 h-auto mx-auto mb-4" />
         </div>
 
         {/* Navigation Links */}
-        <nav className="flex flex-col gap-2 text-gray-700">
-          <Link
-            href="/dashboard"
-            onClick={closeSidebar}
-            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-teal-200 hover:text-black transition font-medium group"
-          >
-            <Home className="w-5 h-5 group-hover:scale-110 transition-transform" />
-            <span>Home</span>
-          </Link>
-          <Link
-            href="/dashboard/games"
-            onClick={closeSidebar}
-            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-teal-200 hover:text-black transition font-medium group"
-          >
-            <Gamepad2 className="w-5 h-5 group-hover:scale-110 transition-transform" />
-            <span>Games</span>
-          </Link>
-          <Link
-            href="/dashboard/profile"
-            onClick={closeSidebar}
-            className="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-teal-200 hover:text-black transition font-medium group"
-          >
-            <User className="w-5 h-5 group-hover:scale-110 transition-transform" />
-            <span>Profile</span>
-          </Link>
+        <nav className="flex flex-col gap-2">
+          {navLinks.map((link) => {
+            const Icon = link.icon;
+            const isActive = pathname === link.href;
+            
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={closeSidebar}
+                className={`
+                  flex items-center gap-3 px-4 py-3 rounded-lg 
+                  transition font-medium group relative
+                  ${
+                    isActive
+                      ? "text-cyan-600 bg-white shadow-md hover:scale-105 hover:shadow-lg"
+                      : "text-slate-700 hover:text-cyan-600 hover:bg-white/50 hover:scale-105 hover:shadow-md"
+                  }
+                `}
+              >
+                <Icon className={`w-5 h-5 transition-transform ${isActive ? "scale-110" : "group-hover:scale-110"}`} />
+                <span>{link.label}</span>
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Spacer pushes logout to bottom */}
@@ -86,7 +93,7 @@ const DashboardSidebar = () => {
         <Link
           href="/login"
           onClick={closeSidebar}
-          className="flex items-center justify-center gap-2 px-4 py-3 bg-orange-400 text-white font-semibold rounded-lg hover:bg-orange-500 transition shadow-md hover:shadow-lg"
+          className="flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white font-semibold rounded-lg hover:from-orange-500 hover:to-orange-600 transition shadow-md hover:shadow-lg"
         >
           <LogOut className="w-5 h-5" />
           <span>Logout</span>

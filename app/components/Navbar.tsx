@@ -46,10 +46,10 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`px-4 py-2 font-semibold transition-all rounded-full ${
+                className={`px-4 py-2 font-semibold transition-all relative ${
                   pathname === link.href
-                    ? 'text-white bg-gradient-to-r from-cyan-400 to-teal-400 shadow-md'
-                    : 'text-slate-600 hover:text-white hover:bg-gradient-to-r hover:from-blue-400 hover:to-cyan-400'
+                    ? 'text-cyan-600 after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-teal-400 after:rounded-full'
+                    : 'text-slate-600 hover:text-cyan-600 hover:after:absolute hover:after:bottom-0 hover:after:left-0 hover:after:right-0 hover:after:h-0.5 hover:after:bg-gradient-to-r hover:after:from-blue-400 hover:after:to-cyan-400 hover:after:rounded-full'
                 }`}
               >
                 {link.label}
@@ -60,7 +60,7 @@ export default function Navbar() {
             <div className="flex gap-3 ml-6">
               <Link
                 href="/register"
-                className="px-5 py-2 bg-gradient-to-r from-orange-400 to-coral-400 text-white rounded-full font-semibold hover:from-orange-500 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+                className="px-5 py-2 bg-gradient-to-r from-orange-400 to-coral-400 text-white rounded-full font-semibold hover:from-orange-500 hover:to-coral-500 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
                 style={{backgroundImage: 'linear-gradient(to right, #fb923c, #f97316)'}}
               >
                 Register
@@ -113,10 +113,10 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`block px-4 py-3 font-semibold rounded-2xl transition-all ${
+                  className={`block px-4 py-3 font-semibold transition-all relative ${
                     pathname === link.href
-                      ? 'text-white bg-gradient-to-r from-cyan-400 to-teal-400 shadow-md'
-                      : 'text-slate-600 hover:text-white hover:bg-gradient-to-r hover:from-blue-400 hover:to-cyan-400'
+                      ? 'text-cyan-600 after:absolute after:bottom-2 after:left-4 after:right-4 after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-teal-400 after:rounded-full'
+                      : 'text-slate-600 hover:text-cyan-600'
                   }`}
                   onClick={() => setIsOpen(false)}
                 >

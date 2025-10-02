@@ -43,33 +43,30 @@ const Why = () => {
                 </h2>
 
                 {/* Content Box */}
-                <div className="bg-gradient-to-r from-teal-400 to-cyan-600 rounded-2xl shadow-2xl p-8 md:p-12 relative overflow-hidden">
-                    <h3 className="text-3xl font-bold text-white text-center mb-10">
-                        Why Choose Us
-                    </h3>
+                <div className="bg-gradient-to-r from-teal-300 to-cyan-300 rounded-2xl shadow-2xl p-8 md:p-12 relative overflow-hidden">
 
                     {/* Two Column Grid */}
-                    <div className="grid md:grid-cols-2 gap-x-12 gap-y-6 text-white">
+                    <div className="grid md:grid-cols-2 gap-x-12 gap-y-6 text-gray-800">
                         {/* Left Column */}
                         <div className="space-y-4">
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Play-based therapy that makes learning fun and engaging</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Tailored programs for every child’s unique needs</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Specialized care for children with speech and language delays</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Support for children with autism, Down syndrome, and other challenges</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Evidence-based methods combined with creativity and care</p>
                             </div>
                             </div>
@@ -77,23 +74,23 @@ const Why = () => {
                             {/* Right Column */}
                             <div className="space-y-4">
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Experienced and passionate therapists</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">A warm, safe, and child-friendly environment</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Family-centered approach — parents are part of the journey</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Flexible scheduling that adapts to family life</p>
                             </div>
                             <div className="flex items-start gap-3">
-                                <span className="text-gray-50 text-xl flex-shrink-0 mt-1">✓</span>
+                                <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
                                 <p className="text-base md:text-lg">Building confidence, communication, and independence</p>
                             </div>
                         </div>

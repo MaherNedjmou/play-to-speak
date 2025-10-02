@@ -13,7 +13,7 @@ export default function DashboardLayout({
           {/* Sidebar */}
           <DashboardSidebar />
           {/* Main Content */}
-          <main className="flex-1 bg-gray-50">
+          <main className="flex-1 lg:ml-64 bg-gray-50">
             {children}
           </main>
         </div>

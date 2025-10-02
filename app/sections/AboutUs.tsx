@@ -63,7 +63,7 @@ const Section = () => {
               { number: "2K+", label: "Children Helped" },
             ].map((stat, index) => (
               <div key={index} className="flex justify-center">
-                <div className="bg-teal-500 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
+                <div className="bg-teal-400 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
                   <div className="transform -rotate-45 text-center">
                     <div className="text-2xl font-bold mb-1">{stat.number}</div>
                     <div className="text-2xs font-semibold leading-tight ">{stat.label}</div>

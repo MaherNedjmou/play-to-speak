@@ -46,7 +46,7 @@ const DashboardSidebar = () => {
       {/* Sidebar */}
       <aside
         className={`
-          fixed  inset-y-0 left-0 z-40
+          fixed inset-y-0 left-0 z-40
           w-64 bg-gradient-to-b from-teal-200 to-teal-400 
           h-screen shadow-2xl flex flex-col p-6
           transform transition-transform duration-300 ease-in-out

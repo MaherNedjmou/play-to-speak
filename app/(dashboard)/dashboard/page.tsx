@@ -1,7 +1,7 @@
 "use client"
 
-import { useState } from "react"
 import Link from "next/link"
+import { Gamepad2 } from 'lucide-react';
 
 export default function DashboardPage() {
   const kidName = "Ahmed"
@@ -12,45 +12,31 @@ export default function DashboardPage() {
     { id: 3, name: "Say it Right", icon: "🗣️", iconBg: "bg-orange-100" }
   ]
 
-  const allStickers = [
-    { id: 1, icon: "🌟", label: "Super Star" },
-    { id: 2, icon: "🏆", label: "Champion" },
-    { id: 3, icon: "🎨", label: "Creative Mind" },
-    { id: 4, icon: "🦁", label: "Brave Learner" },
-    { id: 5, icon: "🚀", label: "Rocket Learner" }
-  ]
-
-  const [stickersUnlocked, setStickersUnlocked] = useState<number>(0)
-  const [popupSticker, setPopupSticker] = useState<any | null>(null)
-
-  // Simulate finishing a game = unlock sticker
-  const handleFinishGame = () => {
-    if (stickersUnlocked < allStickers.length) {
-      const newSticker = allStickers[stickersUnlocked]
-      setStickersUnlocked(stickersUnlocked + 1)
-      setPopupSticker(newSticker)
-
-      setTimeout(() => setPopupSticker(null), 3000)
-    }
+  const profileInfo = {
+    name: "Ahmed Benali",
+    age: 5,
+    gamesPlayed: 5,
+    avatar: "https://api.dicebear.com/7.x/big-smile/svg?seed=Ahmed"
   }
 
   return (
     <div className="p-4 md:p-8 bg-gray-50 max-w-7xl mx-auto relative">
       
-      {/* Welcome Banner */}
-      <div className="bg-gradient-to-r from-teal-500 to-teal-400 rounded-3xl p-8 mb-8 shadow-lg relative overflow-hidden">
-        <div className="flex justify-between items-start relative z-10">
-          <div>
-            <h1 className="text-3xl md:text-4xl font-bold text-white mb-2 drop-shadow-md">
-              Hi {kidName}!
-            </h1>
-            <p className="text-white text-lg mb-4">Ready to play and learn today?</p>
-          </div>
-          <div className="overflow-hidden md:block w-24 h-24 bg-white rounded-full shadow-lg flex-shrink-0">
-            <img
-              src="https://images.unsplash.com/photo-1499714608240-22fc6ad53fb2?auto=format&fit=crop&w=880&q=80"
-              alt=""
-            />
+      {/* Welcome Banner - ENHANCED */}
+      <div className="bg-gradient-to-r from-teal-500 to-teal-400 rounded-3xl p-6 mb-8 shadow-lg relative overflow-hidden">
+        <div className="flex justify-between items-center relative z-10">
+          <div className="flex items-center gap-4">
+            {/* Avatar */}
+            <div className="w-16 h-16 bg-white rounded-full overflow-hidden shadow-md flex-shrink-0">
+              <img src={profileInfo.avatar} alt="Profile" className="w-full h-full object-cover" />
+            </div>
+            {/* Welcome Text */}
+            <div>
+              <h1 className="text-2xl md:text-3xl font-bold text-white drop-shadow-md">
+                Hi {kidName}!
+              </h1>
+              <p className="text-white text-sm md:text-base">Ready to play and learn today?</p>
+            </div>
           </div>
         </div>
       </div>
@@ -80,7 +66,6 @@ export default function DashboardPage() {
                   <h3 className="font-semibold text-gray-800 mb-1">{game.name}</h3>
                 </div>
                 <button
-                  onClick={handleFinishGame}
                   className="px-5 py-2 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition hover:scale-105 hover:cursor-pointer"
                 >
                   Play
@@ -90,42 +75,42 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        {/* Sticker Section */}
+        {/* Profile Quick View Section */}
         <div className="bg-white rounded-3xl p-6 md:p-8 shadow-lg">
-          <h2 className="text-2xl font-bold text-gray-800 mb-6">Your Stickers</h2>
-          <div className="grid grid-cols-3 gap-6">
-            {allStickers.map((sticker, index) => (
-              <div
-                key={sticker.id}
-                className={`flex flex-col items-center justify-center p-4 rounded-2xl shadow-md transition ${
-                  index < stickersUnlocked
-                    ? "bg-gradient-to-br from-teal-300 to-blue-300 text-white"
-                    : "bg-gray-200 opacity-50"
-                }`}
-              >
-                <span className="text-4xl">{sticker.icon}</span>
-                <p className="mt-2 text-sm font-semibold">{sticker.label}</p>
-              </div>
-            ))}
+          <div className="flex justify-between items-center mb-6">
+            <h2 className="text-2xl font-bold text-gray-800">My Info</h2>
+            <Link
+              href="/dashboard/profile"
+              className="text-orange-500 hover:text-orange-600 font-semibold flex items-center gap-1"
+            >
+              View Profile <span>→</span>
+            </Link>
           </div>
-          <p className="mt-6 text-center text-gray-600">
-            {stickersUnlocked < allStickers.length
-              ? `Play more games to unlock your next sticker!`
-              : "🎉 You unlocked all stickers! Great job!"}
-          </p>
+
+          {/* Avatar and Name */}
+          <div className="flex items-center gap-4 mb-6 pb-6 border-b border-gray-200">
+            <div className="w-20 h-20 bg-teal-100 rounded-full overflow-hidden shadow-md flex-shrink-0">
+              <img src={profileInfo.avatar} alt="Profile" className="w-full h-full object-cover" />
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-gray-800">{profileInfo.name}</h3>
+              <p className="text-gray-600">{profileInfo.age} years old</p>
+            </div>
+          </div>
+
+          {/* Quick Stats */}
+          <div className="flex items-center justify-between bg-orange-100 rounded-xl p-3">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 bg-gray-50 rounded-lg flex items-center justify-center text-white">
+                <Gamepad2 className="w-5 h-5 text-orange-500" />
+              </div>
+              <span className="font-semibold text-gray-700">Games Played</span>
+            </div>
+            <span className="text-2xl font-bold text-orange-600">{profileInfo.gamesPlayed}</span>
+          </div>
+
         </div>
       </div>
-
-      {/* Popup Animation */}
-      {popupSticker && (
-        <div className="fixed inset-0 flex items-center justify-center bg-transparent bg-opacity-40 z-50">
-          <div className="bg-gradient-to-r from-teal-400 to-blue-400 rounded-3xl shadow-xl p-8 flex flex-col items-center text-white animate-bounce">
-            <span className="text-6xl">{popupSticker.icon}</span>
-            <h3 className="mt-4 text-xl font-bold">New Sticker!</h3>
-            <p className="text-lg font-semibold">{popupSticker.label}</p>
-          </div>
-        </div>
-      )}
 
       {/* Motivational Section */}
       <div className="my-18 text-center text-gray-800">
@@ -138,7 +123,6 @@ export default function DashboardPage() {
           You're on an incredible journey of growth and learning!
         </p>
       </div>
-
     </div>
   )
 }

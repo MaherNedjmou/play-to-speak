@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { Home, Users, FileText, LogOut, Menu, X } from "lucide-react";
+import { Home, Users, LogOut, Menu, X } from "lucide-react";
 import logo from "../../public/logo.png";
 
 const AdminSidebar = () => {
@@ -20,8 +20,7 @@ const AdminSidebar = () => {
 
   const navLinks = [
     { href: "/admin", label: "Home", icon: Home },
-    { href: "/admin/kids", label: "Manage Kids", icon: Users },
-    { href: "/admin/reports", label: "Reports", icon: FileText },
+    { href: "/admin/kids", label: "Kids", icon: Users },
   ];
 
   return (
@@ -46,7 +45,7 @@ const AdminSidebar = () => {
       {/* Sidebar */}
       <aside
         className={`
-          fixed lg:static inset-y-0 left-0 z-40
+          fixed inset-y-0 left-0 z-40
           w-64 bg-gradient-to-b from-teal-200 to-teal-400
           h-screen shadow-2xl flex flex-col p-6
           transform transition-transform duration-300 ease-in-out

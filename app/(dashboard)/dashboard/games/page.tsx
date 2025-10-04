@@ -6,12 +6,12 @@ const Page = () => {
   const games = [
     {
       id: 1,
-      title: "Word Explorer",
+      title: "Crashing Ship",
       description: "Practice pronouncing words with fun adventures!",
       image: "",
       bgGradient: "from-pink-400 to-pink-200",
       buttonColor: "from-teal-400 to-teal-500 hover:from-teal-500 hover:to-teal-600",
-      route: "/dashboard/games/word-explorer"
+      route: "/dashboard/games/crashing-ship"
     },
     {
       id: 2,

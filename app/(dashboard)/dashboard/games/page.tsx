@@ -1,17 +1,18 @@
 import React from 'react';
 import Link from 'next/link';
 import { Gamepad2 } from 'lucide-react';
+import bunny_adventure_img from '@/public/games/bunny-adventure/assets/start_bg.png';
 
 const Page = () => {
   const games = [
     {
       id: 1,
-      title: "Crashing Ship",
-      description: "Practice pronouncing words with fun adventures!",
-      image: "",
+      title: "مغامرة أرنوبة",
+      description: "ساعد أرنوبة في اختيار الطريق الصحيح للعودة إلى المنزل",
+      image: bunny_adventure_img,
       bgGradient: "from-pink-400 to-pink-200",
       buttonColor: "from-teal-400 to-teal-500 hover:from-teal-500 hover:to-teal-600",
-      route: "/dashboard/games/crashing-ship"
+      route: "/dashboard/games/bunny-adventure"
     },
     {
       id: 2,
@@ -71,6 +72,17 @@ const Page = () => {
           >
             {/* Game Image/Icon */}
             <div className={`bg-gradient-to-br from-gray-300 to-gray-400 h-48 flex items-center justify-center relative overflow-hidden`}>
+              {game.image ? (
+                <img
+                  src={typeof game.image === "string" ? game.image : game.image.src}
+                  className="w-full h-full object-cover"
+                  alt={game.title}
+                />
+              ) : (
+                <div className="w-full h-full flex items-center justify-center text-gray-400 text-6xl">
+                  <Gamepad2 className="w-16 h-16" />
+                </div>
+              )}
             </div>
 
             {/* Game Details */}

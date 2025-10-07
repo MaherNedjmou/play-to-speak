@@ -8,42 +8,31 @@ export default function GameDetailPage() {
 
   const games: Record<
     string,
-    { title: string; description: string; path: string }
+    { title: string; path: string }
   > = {
-    "crashing-ship": {
-      title: "Crashing Ship",
-      description: "Practice pronouncing words with fun adventures!",
-      path: "/games/crashing-ship/index.html",
+    "bunny-adventure": {
+      title: "مغامرة أرنوبة",
+      path: "/games/bunny-adventure/index.html",
     },
     "memory-match": {
       title: "Memory Match",
-      description: "Match pictures with sounds to boost your memory!",
       path: "/games/memory-match/index.html",
     },
     "say-it-right": {
       title: "Say it Right",
-      description: "Repeat words to train your pronunciation skills!",
       path: "/games/say-it-right/index.html",
     },
     "spelling-bee": {
       title: "Spelling Bee",
-      description: "Test your spelling skills with challenging words!",
       path: "/games/spelling-bee/index.html",
     },
     "grammar-quest": {
       title: "Grammar Quest",
-      description: "Go on an adventure while learning grammar rules!",
       path: "/games/grammar-quest/index.html",
     },
     "vocab-builder": {
       title: "Vocab Builder",
-      description: "Expand your vocabulary with exciting challenges!",
       path: "/games/vocab-builder/index.html",
-    },
-    "bunny-adventure": {
-      title: "Bunny Adventure",
-      description: "Help kids learn letters with Bunny’s fun challenge!",
-      path: "/games/bunny-adventure/index.html",
     },
   };
 

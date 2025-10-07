@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مغامرة أرنوبة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="confetti"></div>
+        
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <h1>مغامرة أرنوبة</h1>
+            <p>
+                ساعد أرنوبة في اختيار الطريق الصحيح للعودة إلى المنزل! 
+            </p>
+            <button onclick="startGame()">ابدأ اللعب</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen">
+            <div id="score">النقاط: <span id="score-value">0</span></div>
+            
+            <div id="speech-bubble">
+                <button id="play-sound-btn" onclick="playLetterSound()">🔊</button>
+                <div id="letter-display">أ</div>
+            </div>
+
+            <div id="paths-container"></div>
+
+            <div id="bunny-wrapper">
+              <img id="bunny-character" src="assets/bunny_idle.gif" alt="Bunny" onerror="this.style.display='none'">
+            </div>
+
+        </div>
+
+        <!-- End Screen -->
+        <div id="end-screen">
+            <h1>أحسنت ! لقد عادت أرنوبة الى منزلها</h1>
+            <p >
+                حصلت على <span id="final-score">0</span> إجابة صحيحة!
+            </p>
+            <button onclick="restartGame()">🔄 العب مرة أخرى</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

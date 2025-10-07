@@ -1,0 +1,286 @@
+        @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Baloo Bhaijaan 2', cursive;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        #game-container {
+            width: 100%;
+            height: 100vh;
+            background: url('assets/bg.png') no-repeat center center/cover;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #start-screen, #game-screen, #end-screen {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            
+            align-items: center;
+            padding: 20px;
+        }
+
+        #start-screen {
+            display: flex;
+            z-index: 10;
+            background: url('assets/start_bg.png') no-repeat center center/cover;
+        }
+
+        #end-screen {
+            background: url('assets/end_bg.png') no-repeat center center/cover;
+        }
+
+        .bunny {
+          width: clamp(180px, 25vw, 250px);
+          transform: scale(1.2);
+          transform-origin: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: clamp(32px, 6vw, 48px);
+            text-shadow: 3px 3px 0 #fff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            color: rgb(238, 236, 236);
+            text-align: center;
+            margin-bottom: 30px;
+            max-width: 850px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: clamp(15px, 3vw, 20px) clamp(30px, 6vw, 50px);
+            font-size: clamp(20px, 3.5vw, 28px);
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: inherit;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Game Screen Layout */
+        #game-screen {
+            display: none;
+        }
+
+        #score {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: clamp(18px, 2.5vh, 24px);
+            color: #667eea;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+
+        #speech-bubble {
+            position: absolute;
+            bottom: 8%;
+            right: 55%;
+            background: white;
+            padding: 15px 25px;
+            border-radius: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            z-index: 10;
+        }
+        
+        #speech-bubble::after {
+            content: '';
+            position: absolute;
+            right: -15px;
+            bottom: 20px;
+            border: 15px solid transparent;
+            border-left-color: white;
+        }
+
+        #play-sound-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s;
+        }
+
+        #play-sound-btn:hover {
+            transform: scale(1.1);
+        }
+
+        #letter-display {
+            font-size: clamp(32px, 5vh, 48px);
+            color: #ff6b9d;
+            font-weight: bold;
+        }
+
+        /* Paths and Cards Container */
+        #paths-container {
+            position: absolute;
+            top: 15%;
+            width: 100%;
+            height: 50%;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            padding: 8% 5%;
+        }
+
+        .path-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 30%;
+            max-width: 250px;
+        }
+
+        .path-card {
+            background: url('assets/box_bg.svg') no-repeat center center/cover;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            min-height: 140px;
+
+        }
+
+        .path-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+        }
+
+        .path-card .icon {
+            font-size: clamp(48px, 8vh, 72px);
+        }
+
+        .path-card .label {
+            font-size: clamp(1.5rem, 2.5vh, 2.5rem);
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        #bunny-wrapper {
+          position: absolute;
+          bottom: 5%;
+          left: 45%;
+          
+          transform: scale(1.2);
+          transform-origin: center;
+          transition: transform 1s ease-in-out;
+          z-index: 5;
+        }
+
+        #bunny-character {
+            width: clamp(180px, 25vh, 250px);
+            transform: scaleX(1);
+            transition: none !important; 
+        }
+
+        /* Animations */
+        .correct {
+            animation: correct 0.5s;
+            background: linear-gradient(135deg, #667eea 0%, #8fd3f4 100%) !important;
+        }
+
+        .wrong {
+            animation: shake 0.5s;
+        }
+
+        @keyframes correct {
+            0%, 100% { transform: translateY(-10px) scale(1); }
+            50% { transform: translateY(-10px) scale(1.15); }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        #confetti {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        .confetti-piece {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            animation: confetti-fall 3s linear forwards;
+        }
+
+        @keyframes confetti-fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .path-wrapper {
+                width: 32%;
+            }
+            
+            #paths-container {
+                top: 10%;
+            }
+            
+            .path-line {
+                height: 25vh;
+            }
+        }
+
+        @media (max-height: 600px) {
+            .path-line {
+                height: 20vh;
+            }
+            
+            #paths-container {
+                top: 10%;
+            }
+        }

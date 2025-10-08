@@ -31,50 +31,50 @@ const ContactForm = () => {
       <div className='max-w-7xl mx-auto'>
         {/* Title */}
         <h2 className='text-3xl font-bold text-orange-500 text-center mb-12'>
-          Contact ألعب لأتكلم
+          اتصل بـ ألعب لأتكلم
         </h2>
 
         {/* Contact Section */}
         <div className='bg-cyan-50 rounded-2xl shadow-lg p-8 md:p-12'>
           <div className='grid md:grid-cols-2 gap-12'>
-            {/* Left Column - Contact Info */}
-            <div>
-              <p className='text-gray-700 text-2sm mb-2'>We’re here for you</p>
+            {/* Right Column - Contact Info */}
+            <div className='text-right order-2 md:order-1'>
+              <p className='text-gray-700 text-2sm mb-2'>نحن هنا من أجلك</p>
               <h3 className='text-3xl md:text-4xl font-bold text-teal-500 mb-6'>
-                Get In Touch
+                تواصل معنا
               </h3>
               <p className='text-gray-700 leading-relaxed mb-6'>
-                At <span className='font-semibold'>ألعب لأتكلم</span>, we believe every child deserves the chance 
-                to express themselves and grow with confidence.  
-                If you have questions about our therapy sessions, want to learn more 
-                about our programs, or wish to schedule an evaluation — we’d love to hear from you.
+                في <span className='font-semibold'>ألعب لأتكلم</span>، نؤمن بأن كل طفل يستحق الفرصة
+                للتعبير عن نفسه والنمو بثقة.
+                إذا كانت لديك أسئلة حول جلساتنا العلاجية، أو ترغب في معرفة المزيد
+                عن برامجنا، أو تريد جدولة تقييم — نحن نحب أن نسمع منك.
               </p>
               <p className='text-gray-800 font-semibold'>
-                Fill out the form below and our team will get back to you as soon as possible.
+                املأ النموذج أدناه وسيتواصل معك فريقنا في أقرب وقت ممكن.
               </p>
             </div>
 
-            {/* Right Column - Form */}
-            <div className='bg-white rounded-xl shadow-md p-8'>
+            {/* Left Column - Form */}
+            <div className='bg-white rounded-xl shadow-md p-8 order-1 md:order-2'>
               <form onSubmit={handleSubmit} className='space-y-4'>
                 {/* Name Fields */}
                 <div className='grid grid-cols-2 gap-4'>
                   <input
                     type='text'
                     name='firstName'
-                    placeholder='First Name'
+                    placeholder='الاسم الأول'
                     value={formData.firstName}
                     onChange={handleChange}
-                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
+                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent text-right'
                     required
                   />
                   <input
                     type='text'
                     name='lastName'
-                    placeholder='Last Name'
+                    placeholder='اسم العائلة'
                     value={formData.lastName}
                     onChange={handleChange}
-                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
+                    className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent text-right'
                     required
                   />
                 </div>
@@ -83,10 +83,10 @@ const ContactForm = () => {
                 <input
                   type='email'
                   name='email'
-                  placeholder='Email'
+                  placeholder='البريد الإلكتروني'
                   value={formData.email}
                   onChange={handleChange}
-                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
+                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent text-right'
                   required
                 />
 
@@ -94,30 +94,30 @@ const ContactForm = () => {
                 <input
                   type='tel'
                   name='phone'
-                  placeholder='Phone'
+                  placeholder='رقم الهاتف'
                   value={formData.phone}
                   onChange={handleChange}
-                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent'
+                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent text-right'
                   required
                 />
 
                 {/* Message */}
                 <textarea
                   name='message'
-                  placeholder='Your Message'
+                  placeholder='رسالتك'
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 resize-none'
+                  className='w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 resize-none text-right'
                   required
                 ></textarea>
 
                 {/* Submit Button */}
                 <button
                   type='submit'
-                  className=" px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
+                  className="w-full px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
                 >
-                  Send Message
+                  إرسال الرسالة
                 </button>
               </form>
             </div>

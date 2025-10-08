@@ -1,4 +1,5 @@
 import puzzle_banner from '../../public/puzzle_banner.png';
+
 const Why = () => {
   return (
     <>
@@ -7,27 +8,24 @@ const Why = () => {
             <div className="max-w-4xl mx-auto text-center">
             {/* Title */}
             <h1 className="text-4xl font-bold text-orange-500 mb-12 relative inline-block">
-                About ألعب لأتكلم
+                عن ألعب لأتكلم
             </h1>
 
             {/* Content */}
-            <div className="space-y-6 text-gray-700 leading-relaxed">
+            <div className="space-y-6 text-gray-700 leading-relaxed text-right">
                 <p className="text-base">
-                <span className="font-semibold">ألعب لأتكلم</span> was founded with one clear mission:
-                to help every child express themselves and find their voice. We believe
-                that therapy is most effective when it is playful, enjoyable, and
-                engaging.
+                <span className="font-semibold">ألعب لأتكلم</span> تأسست بمهمة واضحة:
+                مساعدة كل طفل على التعبير عن نفسه وإيجاد صوته. نؤمن بأن العلاج يكون أكثر فعالية
+                عندما يكون مرحًا وممتعًا وجذابًا.
                 </p>
                 <p className="text-base">
-                That’s why our sessions combine modern, evidence-based techniques with
-                interactive activities and educational games. This unique approach not
-                only develops language and communication skills, but also builds
-                children’s confidence and joy in learning.
+                لهذا السبب تجمع جلساتنا بين التقنيات الحديثة القائمة على الأدلة والأنشطة التفاعلية
+                والألعاب التعليمية. هذا النهج الفريد لا يطور مهارات اللغة والتواصل فحسب، بل يبني أيضًا
+                ثقة الأطفال وفرحتهم في التعلم.
                 </p>
                 <p className="text-base">
-                Our vision is to make speech and language therapy accessible, effective,
-                and fun — so that every child, regardless of their challenges, has the
-                chance to communicate, connect, and thrive.
+                رؤيتنا هي جعل علاج النطق واللغة متاحًا وفعالًا وممتعًا — حتى يتمكن كل طفل، بغض النظر
+                عن التحديات التي يواجهها، من التواصل والارتباط والازدهار.
                 </p>
             </div>
             </div>
@@ -39,7 +37,7 @@ const Why = () => {
             <div className="max-w-7xl mx-auto">
                 {/* Title */}
                 <h2 className="text-4xl font-bold text-orange-500 text-center mb-12">
-                Why Choose ألعب لأتكلم?
+                لماذا تختار ألعب لأتكلم؟
                 </h2>
 
                 {/* Content Box */}
@@ -47,51 +45,51 @@ const Why = () => {
 
                     {/* Two Column Grid */}
                     <div className="grid md:grid-cols-2 gap-x-12 gap-y-6 text-gray-800">
-                        {/* Left Column */}
+                        {/* Right Column */}
                         <div className="space-y-4">
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Play-based therapy that makes learning fun and engaging</p>
+                                <p className="text-base md:text-lg">علاج قائم على اللعب يجعل التعلم ممتعًا وجذابًا</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Tailored programs for every child’s unique needs</p>
+                                <p className="text-base md:text-lg">برامج مخصصة لاحتياجات كل طفل الفريدة</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Specialized care for children with speech and language delays</p>
+                                <p className="text-base md:text-lg">رعاية متخصصة للأطفال الذين يعانون من تأخر النطق واللغة</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Support for children with autism, Down syndrome, and other challenges</p>
+                                <p className="text-base md:text-lg">دعم للأطفال المصابين بالتوحد ومتلازمة داون وتحديات أخرى</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Evidence-based methods combined with creativity and care</p>
+                                <p className="text-base md:text-lg">أساليب قائمة على الأدلة مع الإبداع والرعاية</p>
                             </div>
                             </div>
 
-                            {/* Right Column */}
+                            {/* Left Column */}
                             <div className="space-y-4">
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Experienced and passionate therapists</p>
+                                <p className="text-base md:text-lg">معالجون ذوو خبرة وشغف</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">A warm, safe, and child-friendly environment</p>
+                                <p className="text-base md:text-lg">بيئة دافئة وآمنة وصديقة للأطفال</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Family-centered approach — parents are part of the journey</p>
+                                <p className="text-base md:text-lg">نهج يركز على الأسرة — الآباء جزء من الرحلة</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Flexible scheduling that adapts to family life</p>
+                                <p className="text-base md:text-lg">جدولة مرنة تتكيف مع حياة الأسرة</p>
                             </div>
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 text-right">
                                 <span className="text-orange-500 text-xl flex-shrink-0 mt-1">✓</span>
-                                <p className="text-base md:text-lg">Building confidence, communication, and independence</p>
+                                <p className="text-base md:text-lg">بناء الثقة والتواصل والاستقلالية</p>
                             </div>
                         </div>
                     </div>
@@ -116,16 +114,16 @@ const Why = () => {
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
             {[
-              { number: "5+", label: "Years of Experience" },
-              { number: "20+", label: "Expert Therapists" },
-              { number: "1K+", label: "Therapy Sessions Delivered" },
-              { number: "2K+", label: "Children Helped" },
+              { number: "+5", label: "سنوات من الخبرة" },
+              { number: "+20", label: "معالج متخصص" },
+              { number: "+1000", label: "جلسة علاجية" },
+              { number: "+2000", label: "طفل تم مساعدته" },
             ].map((stat, index) => (
               <div key={index} className="flex justify-center">
-                <div className="bg-teal-400 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40  flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
+                <div className="bg-teal-400 text-white p-8 rounded-3xl transform rotate-45 w-40 h-40 flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
                   <div className="transform -rotate-45 text-center">
                     <div className="text-2xl font-bold mb-1">{stat.number}</div>
-                    <div className="text-2xs font-semibold leading-tight ">{stat.label}</div>
+                    <div className="text-2xs font-semibold leading-tight">{stat.label}</div>
                   </div>
                 </div>
               </div>
@@ -136,42 +134,38 @@ const Why = () => {
           <div className="grid md:grid-cols-2 gap-8">
             {/* Vision Card */}
             <div className="bg-gradient-to-br from-orange-400 to-orange-500 hover:from-cyan-400 hover:to-teal-600 transition-all text-white rounded-2xl p-8 shadow-2xl relative">
-              <div className="absolute -top-8 left-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
+              <div className="absolute -top-8 right-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
                 <span className="text-3xl">🔭</span>
               </div>
-              <h2 className="text-3xl font-bold mb-6 mt-4">Our Vision</h2>
-              <p className="leading-relaxed">
-                To give every child the chance to express themselves — because
-                every word has value and every voice deserves to be heard.
+              <h2 className="text-3xl font-bold mb-6 mt-4 text-right">رؤيتنا</h2>
+              <p className="leading-relaxed text-right">
+                منح كل طفل الفرصة للتعبير عن نفسه — لأن كل كلمة لها قيمة وكل صوت يستحق أن يُسمع.
               </p>
             </div>
 
             {/* Mission Card */}
             <div className="bg-gradient-to-br from-orange-400 to-orange-500 hover:from-cyan-400 hover:to-teal-600 transition-all text-white rounded-2xl p-8 shadow-2xl relative">
-              <div className="absolute -top-8 left-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
+              <div className="absolute -top-8 right-8 bg-white rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
                 <span className="text-3xl">🎯</span>
               </div>
-              <h2 className="text-3xl font-bold mb-6 mt-4">Our Mission</h2>
-              <ul className="space-y-3 leading-relaxed">
+              <h2 className="text-3xl font-bold mb-6 mt-4 text-right">مهمتنا</h2>
+              <ul className="space-y-3 leading-relaxed text-right">
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="ml-2">•</span>
                   <span>
-                    Provide individual and group therapy sessions tailored to
-                    each child’s needs.
+                    توفير جلسات علاجية فردية وجماعية مخصصة لاحتياجات كل طفل.
                   </span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="ml-2">•</span>
                   <span>
-                    Use interactive educational games to make therapy engaging
-                    and effective.
+                    استخدام الألعاب التعليمية التفاعلية لجعل العلاج جذابًا وفعالًا.
                   </span>
                 </li>
                 <li className="flex items-start">
-                  <span className="mr-2">•</span>
+                  <span className="ml-2">•</span>
                   <span>
-                    Support and guide families to help them reinforce progress
-                    at home.
+                    دعم وتوجيه العائلات لمساعدتهم في تعزيز التقدم في المنزل.
                   </span>
                 </li>
               </ul>

@@ -7,19 +7,19 @@ import logo from '../../public/logo.png'
 const Testimonials = () => {
   const testimonials = [
     {
-      name: "Amina B.",
-      role: "Parent",
-      text: "My son loves playing the games here! I can see his skills improving while he’s having fun."
+      name: "أمينة ب.",
+      role: "ولي أمر",
+      text: "ابني يحب اللعب هنا! أرى مهاراته تتحسن بينما يستمتع."
     },
     {
-      name: "Karim M.",
-      role: "Parent",
-      text: "This platform made learning enjoyable for my daughter. She asks every day when she can play again."
+      name: "كريم م.",
+      role: "ولي أمر",
+      text: "جعلت هذه المنصة التعلم ممتعًا لابنتي. تسأل كل يوم متى يمكنها اللعب مرة أخرى."
     },
     {
-      name: "Sara L.",
-      role: "Parent",
-      text: "I really appreciate how the games are both fun and educational. My child is learning faster than before."
+      name: "سارة ل.",
+      role: "ولي أمر",
+      text: "أنا حقًا أقدر كيف أن الألعاب ممتعة وتعليمية في نفس الوقت. طفلي يتعلم أسرع من ذي قبل."
     }
   ]
 
@@ -37,19 +37,24 @@ const Testimonials = () => {
     <section className='bg-gray-50 py-20 px-4'>
       <div className='max-w-7xl mx-auto'>
         {/* Title */}
-        <h2 className='text-4xl font-bold text-orange-500 mb-12'>
-          TESTIMONIALS
+        <h2 className='text-4xl font-bold text-orange-500 mb-12 text-right'>
+          آراء العملاء
         </h2>
 
         {/* Content Grid */}
-        <div className='grid md:grid-cols-2 items-start'>
+        <div className='grid md:grid-cols-2 items-start gap-8 '>
+          {/* Right Column - Logo */}
+          <div className='flex items-center justify-center order-2 md:order-1'>
+            <Image src={logo} alt='شعار ألعب لأتكلم' className='max-h-48 object-contain' />
+          </div>
+
           {/* Left Column - Testimonial Card with Navigation */}
-          <div className='relative flex items-center gap-4'>
-            {/* Left Arrow */}
+          <div className='relative flex items-center gap-4 order-1 md:order-2'>
+            {/* Right Arrow (comes first in RTL) */}
             <button
-              onClick={handlePrev}
+              onClick={handleNext}
               className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-teal-400 hover:cursor-pointer transition shadow-md'
-              aria-label='Previous testimonial'
+              aria-label='التالي'
             >
               <span className='text-3xl text-gray-600 leading-none'>‹</span>
             </button>
@@ -69,19 +74,14 @@ const Testimonials = () => {
                 </p>
             </div>
 
-            {/* Right Arrow */}
+            {/* Left Arrow (comes last in RTL) */}
             <button
-              onClick={handleNext}
+              onClick={handlePrev}
               className='flex-shrink-0 w-12 h-12 bg-white border-2 border-gray-300 rounded-full flex items-center justify-center hover:bg-gray-50 hover:border-teal-400 hover:cursor-pointer transition shadow-md'
-              aria-label='Next testimonial'
+              aria-label='السابق'
             >
               <span className='text-3xl text-gray-600 leading-none'>›</span>
             </button>
-          </div>
-
-          {/* Right Column - Logo */}
-          <div className='flex items-center justify-center'>
-            <Image src={logo} alt='QISH Logo' className='max-h-48 object-contain' />
           </div>
         </div>
       </div>

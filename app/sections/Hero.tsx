@@ -5,48 +5,48 @@ const Hero = () => {
   const whatWeTreat = [
     {
       icon: "🗣️",
-      title: "Speech Difficulties"
+      title: "صعوبات النطق"
     },
     {
       icon: "👂",
-      title: "Hearing Disorders"
+      title: "اضطرابات السمع"
     },
     {
       icon: "🧠",
-      title: "Language Disorders"
+      title: "اضطرابات اللغة"
     },
     {
       icon: "🧩",
-      title: "Autism & Down Syndrome"
+      title: "التوحد ومتلازمة داون"
     },
     {
       icon: "💬",
-      title: "Stuttering"
+      title: "التأتأة"
     },
     {
       icon: "👄",
-      title: "Articulation Problems"
+      title: "مشاكل النطق"
     },
     {
       icon: "🏥",
-      title: "Cleft Palate & Cleft Lip"
+      title: "الشفة الأرنبية والحنك المشقوق"
     },
     {
       icon: "⚕️",
-      title: "Post-Surgical Rehabilitation"
+      title: "التأهيل بعد العمليات"
     },
   ];
 
   return (
     <>
       <section className='relative flex flex-col items-center justify-start min-h-screen text-center p-4 pt-16 pb-32' style={{ backgroundImage: `url(${hero_kids.src})`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
-        <h1 className='text-4xl lg:text-6xl font-bold mb-4 text-gray-800'>Helping Every Child Find Their Voice</h1>
-        <p className='text-lg mb-8 text-gray-600'>Fun and effective therapy sessions, based on the latest scientific methods</p>
+        <h1 className='text-4xl lg:text-6xl font-bold mb-4 text-gray-800'>نساعد كل طفل في إيجاد صوته</h1>
+        <p className='text-lg mb-8 text-gray-600'>جلسات علاجية ممتعة وفعّالة، تعتمد على أحدث الأساليب العلمية</p>
         <Link
           href="/register"
           className="block text-center px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
         >
-          Register Now
+          سجل الآن
         </Link>
       </section>
 
@@ -70,7 +70,7 @@ const Hero = () => {
               ))}
             </div>
           </div>
-          <h2 className='text-4xl font-bold text-white mb-4 text-center mt-12'>What We Treat</h2>
+          <h2 className='text-4xl font-bold text-white mb-4 text-center mt-12'>الحالات التي نعالجها</h2>
         </div>
       </section>
     </>

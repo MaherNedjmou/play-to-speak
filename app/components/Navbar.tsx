@@ -11,10 +11,11 @@ export default function Navbar() {
   const pathname = usePathname()
 
   const navLinks = [
-    { href: '/', label: 'Home' },
-    { href: '/about', label: 'About' },
-    { href: '/games', label: 'Games' },
-    { href: '/contact', label: 'Contact' },
+    { href: '/', label: 'الرئيسية' },
+    { href: '/about', label: 'من نحن' },
+    { href: '/services', label: 'الخدمات' },
+    { href: '/games', label: 'الألعاب' },
+    { href: '/contact', label: 'اتصل بنا' },
   ]
 
   // Add scroll listener
@@ -37,7 +38,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <img src={logo.src} alt="Logo" className="h-16 w-auto" />
+            <img src={logo.src} alt="شعار" className="h-16 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}
@@ -57,19 +58,19 @@ export default function Navbar() {
             ))}
 
             {/* Auth Buttons */}
-            <div className="flex gap-3 ml-6">
+            <div className="flex gap-3 mr-6">
               <Link
                 href="/register"
                 className="px-5 py-2 bg-gradient-to-r from-orange-400 to-coral-400 text-white rounded-full font-semibold hover:from-orange-500 hover:to-coral-500 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
                 style={{backgroundImage: 'linear-gradient(to right, #fb923c, #f97316)'}}
               >
-                Register
+                تسجيل
               </Link>
               <Link
                 href="/login"
                 className="px-5 py-2 border-3 border-cyan-400 text-cyan-600 rounded-full font-semibold hover:bg-cyan-50 transition-all shadow-sm hover:shadow-md"
               >
-                Login
+                دخول
               </Link>
             </div>
           </div>
@@ -113,7 +114,7 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`block px-4 py-3 font-semibold transition-all relative ${
+                  className={`block px-4 py-3 font-semibold transition-all relative text-right ${
                     pathname === link.href
                       ? 'text-cyan-600 after:absolute after:bottom-2 after:left-4 after:right-4 after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-teal-400 after:rounded-full'
                       : 'text-slate-600 hover:text-cyan-600'
@@ -132,14 +133,14 @@ export default function Navbar() {
                   style={{backgroundImage: 'linear-gradient(to right, #fb923c, #f97316)'}}
                   onClick={() => setIsOpen(false)}
                 >
-                  Register
+                  تسجيل
                 </Link>
                 <Link
                   href="/login"
                   className="block text-center px-5 py-3 border-3 border-cyan-400 text-cyan-600 rounded-full font-semibold hover:bg-cyan-50"
                   onClick={() => setIsOpen(false)}
                 >
-                  Login
+                  دخول
                 </Link>
               </div>
             </div>

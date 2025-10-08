@@ -124,7 +124,7 @@
           { icon: "🐜", label: "نملة", correct: true },
           { icon: "🐕", label: "كلب", correct: false }
         ]},
-        { letter: "هـ", options: [
+        { letter: "ه", options: [
           { icon: "🖼️", label: "لوحة", correct: false },
           { icon: "🌙", label: "هلال", correct: true },
           { icon: "🦋", label: "فراشة", correct: false }
@@ -176,7 +176,7 @@
 
             const level = gameData[currentLevel];
             currentLetter = level.letter;
-            document.getElementById("letter-display").textContent = level.letter;
+            // document.getElementById("letter-display").textContent = level.letter;
 
             setTimeout(() => playLetterSound(), 500);
 
@@ -234,7 +234,6 @@ if (isCorrect) {
     playCorrectSound();
     showConfetti();
 
-    // 🐰 Bunny walks to correct card
     moveBunnyToCard(card, () => {
         currentLevel++;
         loadLevel();
@@ -343,6 +342,9 @@ function moveBunnyToCard(card, callback) {
         ];
 
         function showTransitionScreen(onFinish) {
+            // const level = gameData[currentLevel];
+            // currentLetter = level.letter;
+
             let overlay = document.createElement("div");
             overlay.id = "transition-screen";
             overlay.style.position = "fixed";

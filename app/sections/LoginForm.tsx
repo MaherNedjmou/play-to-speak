@@ -32,7 +32,7 @@ const LoginForm = () => {
     )
 
     if (!user) {
-      setError("Invalid email or password")
+      setError("البريد الإلكتروني أو كلمة المرور غير صحيحة")
       return
     }
 
@@ -52,11 +52,11 @@ const LoginForm = () => {
   }
 
   return (
-    <section className="bg-gray-50 py-20 px-4">
+    <section className="bg-gray-50 py-20 px-4" dir="rtl">
       <div className="max-w-7xl mx-auto">
         {/* Title */}
         <h2 className="text-3xl font-bold text-orange-500 text-center mb-12">
-          Child Login
+          تسجيل دخول الطفل
         </h2>
 
         <div className="bg-cyan-50 rounded-2xl shadow-lg p-8 md:p-12">
@@ -64,15 +64,15 @@ const LoginForm = () => {
             {/* Info Column */}
             <div>
               <h3 className="text-2xl md:text-3xl font-bold text-teal-500 mb-6">
-                Welcome Back
+                مرحبا بعودتك
               </h3>
               <p className="text-gray-700 leading-relaxed mb-6">
-                Please log in using the credentials provided to you by{" "}
+                يرجى تسجيل الدخول باستخدام بيانات الاعتماد المقدمة لك من{" "}
                 <span className="font-semibold">ألعب لأتكلم</span>. <br /> 
-                If you don't have an account yet, please <span><Link href="/register" className="font-semibold text-orange-500 hover:underline">Register</Link></span> first.
+                إذا لم يكن لديك حساب بعد، يرجى <span><Link href="/register" className="font-semibold text-orange-500 hover:underline">التسجيل</Link></span> أولاً.
               </p>
               <p className="text-gray-800 font-semibold">
-                Forgot your password? Contact our support team.
+                نسيت كلمة المرور؟ اتصل بفريق الدعم لدينا.
               </p>
             </div>
 
@@ -82,10 +82,10 @@ const LoginForm = () => {
                 <input
                   type="email"
                   name="email"
-                  placeholder="Email"
+                  placeholder="البريد الإلكتروني"
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
+                  className="w-full px-4 py-3 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 text-right"
                   required
                 />
 
@@ -93,28 +93,28 @@ const LoginForm = () => {
                   <input
                     type={showPassword ? "text" : "password"}
                     name="password"
-                    placeholder="Password"
+                    placeholder="كلمة المرور"
                     value={formData.password}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 pr-12 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500"
+                    className="w-full px-4 py-3 pl-12 text-gray-600 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 text-right"
                     required
                   />
                   <button
                     type="button"
                     onClick={togglePasswordVisibility}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-700 focus:outline-none"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-700 focus:outline-none"
                   >
                     {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
                   </button>
                 </div>
 
-                {error && <p className="text-red-500 text-sm">{error}</p>}
+                {error && <p className="text-red-500 text-sm text-right">{error}</p>}
 
                 <button
                   type="submit"
-                  className=" px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
+                  className="w-full px-5 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg hover:cursor-pointer transform hover:-translate-y-0.5"
                 >
-                  Login
+                  تسجيل الدخول
                 </button>
               </form>
             </div>
@@ -123,10 +123,10 @@ const LoginForm = () => {
       </div>
       {/*Mock Users*/}
       <div className="max-w-7xl mx-auto mt-8 text-sm text-gray-500">
-        <p>Use the following mock accounts to log in:</p>
+        <p>استخدم الحسابات التجريبية التالية لتسجيل الدخول:</p>
         <ul className="list-disc list-inside">
-          <li>Admin: <span className="font-semibold">admin@example.com</span> / <span className="font-semibold">1234</span></li>
-          <li>Kid: <span className="font-semibold">kid@example.com</span> / <span className="font-semibold">1234</span></li>
+          <li>المسؤول: <span className="font-semibold">admin@example.com</span> / <span className="font-semibold">1234</span></li>
+          <li>الطفل: <span className="font-semibold">kid@example.com</span> / <span className="font-semibold">1234</span></li>
         </ul>
       </div>
     </section>

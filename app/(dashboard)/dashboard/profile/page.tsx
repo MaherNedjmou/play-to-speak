@@ -7,10 +7,10 @@ const Page = () => {
   const [selectedAvatar, setSelectedAvatar] = useState("https://api.dicebear.com/7.x/big-smile/svg?seed=Ahmed");
   
   const [profileData, setProfileData] = useState({
-    firstname: "Ahmed",
-    lastname: "Benali",
+    firstname: "أحمد",
+    lastname: "بن علي",
     age: 5,
-    parentname: "Sami",
+    parentname: "سامي",
     phone: "123456789",
     email: "sami25@gmail.com",
   });
@@ -29,8 +29,8 @@ const Page = () => {
   const stats = [
     {
       icon: Star,
-      label: "Total Stars",
-      description: "Stars earned",
+      label: "إجمالي النجوم",
+      description: "النجوم المكتسبة",
       value: 4,
       bgColor: "bg-teal-100",
       iconColor: "text-teal-600",
@@ -38,8 +38,8 @@ const Page = () => {
     },
     {
       icon: Gamepad2,
-      label: "Games Played",
-      description: "Total sessions",
+      label: "الألعاب المكتملة",
+      description: "مجموع الجلسات",
       value: 5,
       bgColor: "bg-orange-100",
       iconColor: "text-orange-600",
@@ -47,8 +47,8 @@ const Page = () => {
     },
     {
       icon: BookOpen,
-      label: "Words Learned",
-      description: "New vocabulary",
+      label: "الكلمات المتعلمة",
+      description: "مفردات جديدة",
       value: 17,
       bgColor: "bg-cyan-100",
       iconColor: "text-cyan-600",
@@ -62,11 +62,11 @@ const Page = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-8">
+    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-8" dir="rtl">
       {/* Header */}
       <div className="max-w-6xl mx-auto mb-8 text-center">
-        <h1 className="text-4xl font-bold text-gray-800">My Profile</h1>
-        <p className="text-xl text-gray-600">This is all about amazing you!</p>
+        <h1 className="text-4xl font-bold text-gray-800">ملفي الشخصي</h1>
+        <p className="text-xl text-gray-600">هذا كل شيء عنك !</p>
       </div>
 
       {/* Profile Card */}
@@ -77,11 +77,11 @@ const Page = () => {
             {/* Avatar */}
             <div className="relative">
               <div className="w-32 h-32 bg-gray-100 rounded-full flex items-center justify-center shadow-xl border-4 border-white overflow-hidden">
-                <img src={selectedAvatar} alt="Avatar" className="w-full h-full object-cover" />
+                <img src={selectedAvatar} alt="الصورة الرمزية" className="w-full h-full object-cover" />
               </div>
               <button 
                 onClick={() => setIsAvatarModalOpen(true)}
-                className="absolute bottom-0 right-0 bg-orange-500 p-2 rounded-full text-white hover:bg-orange-600 hover:cursor-pointer transition shadow-lg"
+                className="absolute bottom-0 left-0 bg-orange-500 p-2 rounded-full text-white hover:bg-orange-600 hover:cursor-pointer transition shadow-lg"
               >
                 <Camera className="w-4 h-4" />
               </button>
@@ -89,8 +89,7 @@ const Page = () => {
 
             {/* User Info */}
             <div className="flex-1">
-              <h2 className="text-4xl font-bold text-white mb-2">{profileData.firstname}</h2>
-              <h2 className="text-4xl font-bold text-white mb-2">{profileData.lastname}</h2>
+              <h2 className="text-4xl font-bold text-white mb-2">{profileData.firstname} {profileData.lastname}</h2>
             </div>
           </div>
         </div>
@@ -100,36 +99,36 @@ const Page = () => {
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8">
         {/* Personal Info Card */}
         <div className="bg-white rounded-3xl shadow-lg p-8">
-          <h3 className="text-2xl font-bold text-gray-800 mb-6">Personal Info</h3>
+          <h3 className="text-2xl font-bold text-gray-800 mb-6">المعلومات الشخصية</h3>
 
           <div className="space-y-1">
             {/* Name */}
-            <div className="p-2 ">
-              <label className="block text-sm font-bold text-gray-500">Full Name</label>
+            <div className="p-2">
+              <label className="block text-sm font-bold text-gray-500">الاسم الكامل</label>
               <p className="text-lg text-gray-800 font-semibold">{profileData.firstname} {profileData.lastname}</p>
             </div>
 
             {/* Age */}
             <div className="p-2">
-              <label className="block text-sm font-bold text-gray-500">Age</label>
-              <p className="text-lg text-gray-800 font-semibold">{profileData.age} years old</p>
+              <label className="block text-sm font-bold text-gray-500">العمر</label>
+              <p className="text-lg text-gray-800 font-semibold">{profileData.age} سنوات</p>
             </div>
 
             {/* Parent Name */}
             <div className="p-2">
-              <label className="block text-sm font-bold text-gray-500">Parent Name</label>
+              <label className="block text-sm font-bold text-gray-500">اسم ولي الأمر</label>
               <p className="text-lg text-gray-800 font-semibold">{profileData.parentname}</p>
             </div>
 
             {/* Phone */}
             <div className="p-2">
-              <label className="block text-sm font-bold text-gray-500">Parent Phone</label>
+              <label className="block text-sm font-bold text-gray-500">هاتف ولي الأمر</label>
               <p className="text-lg text-gray-800 font-semibold">{profileData.phone}</p>
             </div>
 
             {/* Email */}
             <div className="p-2">
-              <label className="block text-sm font-bold text-gray-500">Parent Email</label>
+              <label className="block text-sm font-bold text-gray-500">بريد ولي الأمر</label>
               <p className="text-lg text-gray-800 font-semibold">{profileData.email}</p>
             </div>
           </div>
@@ -137,7 +136,7 @@ const Page = () => {
 
         {/* Quick Stats Card */}
         <div className="bg-white rounded-3xl shadow-lg p-8">
-          <h3 className="text-2xl font-bold text-gray-800 mb-6">Quick Stats</h3>
+          <h3 className="text-2xl font-bold text-gray-800 mb-6">إحصائيات سريعة</h3>
           <div className="space-y-4">
             {stats.map((stat, index) => {
               const Icon = stat.icon;
@@ -172,7 +171,7 @@ const Page = () => {
             {/* Close Button */}
             <button
               onClick={() => setIsAvatarModalOpen(false)}
-              className="absolute top-4 right-4 bg-gray-200 hover:bg-gray-300 hover:cursor-pointer rounded-full p-2 transition"
+              className="absolute top-4 left-4 bg-gray-200 hover:bg-gray-300 hover:cursor-pointer rounded-full p-2 transition"
             >
               <X className="w-5 h-5 text-gray-600" />
             </button>
@@ -180,9 +179,9 @@ const Page = () => {
             {/* Modal Header */}
             <div className="text-center mb-6">
               <h2 className="text-3xl font-bold text-gray-800 mb-2 flex items-center justify-center gap-2">
-                Choose Your Avatar!
+                اختر صورتك الرمزية!
               </h2>
-              <p className="text-gray-600">Pick a fun avatar that represents you!</p>
+              <p className="text-gray-600">اختر صورة رمزية ممتعة تمثلك!</p>
             </div>
 
             {/* Avatar Grid */}
@@ -195,7 +194,7 @@ const Page = () => {
                     selectedAvatar === avatar ? 'ring-4 ring-orange-500 scale-105' : ''
                   }`}
                 >
-                  <img src={avatar} alt={`Avatar ${index + 1}`} className="w-full h-full object-cover" />
+                  <img src={avatar} alt={`صورة رمزية ${index + 1}`} className="w-full h-full object-cover" />
                 </button>
               ))}
             </div>

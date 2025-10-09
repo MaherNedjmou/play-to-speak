@@ -16,50 +16,50 @@ const Page = () => {
     },
     {
       id: 2,
-      title: "Memory Match",
-      description: "Match pictures with sounds to boost your memory!",
+      title: "لعبة الذاكرة",
+      description: "اربط الصور بالأصوات لتعزيز ذاكرتك!",
       image: "",
       route: "/dashboard/games/memory-match"
     },
     {
       id: 3,
-      title: "Say it Right",
-      description: "Repeat words to train your pronunciation skills!",
+      title: "انطقها بشكل صحيح",
+      description: "كرر الكلمات لتدريب مهارات النطق لديك!",
       image: "",
       route: "/dashboard/games/say-it-right"
     },
     {
       id: 4,
-      title: "Spelling Bee",
-      description: "Test your spelling skills with challenging words!",
+      title: "مسابقة التهجئة",
+      description: "اختبر مهاراتك في التهجئة بكلمات تحدي!",
       image: "",
       route: "/dashboard/games/spelling-bee"
     },
     {
       id: 5,
-      title: "Grammar Quest",
-      description: "Go on an adventure while learning grammar rules!",
+      title: "مغامرة القواعد",
+      description: "انطلق في مغامرة أثناء تعلم قواعد اللغة!",
       image: "",
       route: "/dashboard/games/grammar-quest"
     },
     {
       id: 6,
-      title: "Vocab Builder",
-      description: "Expand your vocabulary with exciting challenges!",
+      title: "بناء المفردات",
+      description: "وسع مفرداتك مع تحديات مثيرة!",
       image: "",
       route: "/dashboard/games/vocab-builder"
     }
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-8">
+    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 p-8" dir="rtl">
       {/* Header */}
       <div className="max-w-7xl mx-auto mb-12 text-center">
         <h1 className="text-4xl font-extrabold text-gray-800 mb-2">
-          Fun Games
+          ألعاب ممتعة للتعلم
         </h1>
         <p className="text-xl text-gray-600">
-          Choose a game and start your learning adventure!
+          قم باختيار اللعبة المناسبة لك وابدأ التعلم
         </p>
       </div>
 
@@ -97,8 +97,8 @@ const Page = () => {
               {/* Play Button */}
               <Link href={game.route}>
                 <button className={`w-full bg-gradient-to-r from-orange-400 to-orange-500 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lg hover:cursor-pointer flex items-center justify-center gap-2`}>
-                  Play Now!
                   <Gamepad2 className="w-5 h-5" />
+                  <span>بدء اللعبة</span>
                 </button>
               </Link>
             </div>

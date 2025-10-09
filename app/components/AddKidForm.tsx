@@ -35,27 +35,27 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
 
   return (
     <div className="fixed inset-0 backdrop-blur bg-opacity-50 flex items-center justify-center z-50 p-4">
-      <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-        {/* Header */}
+      <div dir="rtl" className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+        {/* العنوان */}
         <div className="flex justify-between items-center p-6 border-b border-gray-200">
-          <h2 className="text-2xl font-bold text-gray-800">Add New Kid</h2>
+          <h2 className="text-2xl font-bold text-gray-800">إضافة طفل جديد</h2>
           <button
             onClick={onClose}
             className="text-gray-400 hover:text-gray-600 transition"
-            aria-label="Close"
+            aria-label="إغلاق"
           >
             <X className="w-6 h-6" />
           </button>
         </div>
 
-        {/* Form */}
+        {/* النموذج */}
         <form onSubmit={handleSubmit} className="p-6">
           <div className="space-y-5">
-            {/* First Name & Last Name */}
+            {/* الاسم واللقب */}
             <div className="grid md:grid-cols-2 gap-4">
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
-                  First Name *
+                  الاسم *
                 </label>
                 <input
                   type="text"
@@ -68,7 +68,7 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               </div>
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
-                  Last Name *
+                  اللقب *
                 </label>
                 <input
                   type="text"
@@ -81,10 +81,10 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               </div>
             </div>
 
-            {/* Age */}
+            {/* العمر */}
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Age *
+                العمر *
               </label>
               <input
                 type="number"
@@ -98,10 +98,10 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               />
             </div>
 
-            {/* Parent Name */}
+            {/* اسم الولي */}
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Parent Name *
+                اسم الولي *
               </label>
               <input
                 type="text"
@@ -113,11 +113,11 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               />
             </div>
 
-            {/* Parent Phone & Email */}
+            {/* رقم الهاتف والبريد الإلكتروني */}
             <div className="grid md:grid-cols-2 gap-4">
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
-                  Parent Phone *
+                  رقم هاتف الولي *
                 </label>
                 <input
                   type="tel"
@@ -130,7 +130,7 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               </div>
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
-                  Parent Email *
+                  البريد الإلكتروني للولي *
                 </label>
                 <input
                   type="email"
@@ -143,10 +143,10 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               </div>
             </div>
 
-            {/* Password */}
+            {/* كلمة المرور */}
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Password *
+                كلمة المرور *
               </label>
               <input
                 type="password"
@@ -158,10 +158,10 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
               />
             </div>
 
-            {/* Condition */}
+            {/* الحالة الصحية أو الملاحظات */}
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Condition
+                الحالة أو الملاحظات
               </label>
               <textarea
                 name="condition"
@@ -173,20 +173,20 @@ export default function AddKidForm({ onClose, onSubmit }: AddKidFormProps) {
             </div>
           </div>
 
-          {/* Footer Buttons */}
+          {/* الأزرار */}
           <div className="flex justify-end gap-3 mt-6 pt-6 border-t border-gray-200">
             <button
               type="button"
               onClick={onClose}
               className="px-6 py-3 bg-gray-100 text-gray-700 rounded-lg font-semibold hover:bg-gray-200 transition"
             >
-              Cancel
+              إلغاء
             </button>
             <button
               type="submit"
               className="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition"
             >
-              Add Kid
+              إضافة الطفل
             </button>
           </div>
         </form>

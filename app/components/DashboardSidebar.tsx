@@ -19,9 +19,9 @@ const DashboardSidebar = () => {
   };
 
   const navLinks = [
-    { href: "/dashboard", label: "Home", icon: Home },
-    { href: "/dashboard/games", label: "Games", icon: Gamepad2 },
-    { href: "/dashboard/profile", label: "Profile", icon: User },
+    { href: "/dashboard", label: "الرئيسية", icon: Home },
+    { href: "/dashboard/games", label: "الألعاب", icon: Gamepad2 },
+    { href: "/dashboard/profile", label: "الملف الشخصي", icon: User },
   ];
 
   return (
@@ -29,8 +29,8 @@ const DashboardSidebar = () => {
       {/* Mobile Menu Button */}
       <button
         onClick={toggleSidebar}
-        className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-cyan-500 text-white rounded-lg shadow-lg hover:bg-cyan-600 transition"
-        aria-label="Toggle menu"
+        className="lg:hidden fixed top-4 right-4 z-50 p-2 bg-cyan-500 text-white rounded-lg shadow-lg hover:bg-cyan-600 transition"
+        aria-label="فتح القائمة"
       >
         {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
       </button>
@@ -46,16 +46,16 @@ const DashboardSidebar = () => {
       {/* Sidebar */}
       <aside
         className={`
-          fixed inset-y-0 left-0 z-40
+          fixed inset-y-0 right-0 z-40
           w-64 bg-gradient-to-b from-teal-200 to-teal-400 
           h-screen shadow-2xl flex flex-col p-6
           transform transition-transform duration-300 ease-in-out
-          ${isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
+          ${isOpen ? "translate-x-0" : "translate-x-full lg:translate-x-0"}
         `}
       >
         {/* Logo / Title */}
         <div className="mb-10">
-          <img src={logo.src} alt="Logo" className="w-20 h-auto mx-auto mb-4" />
+          <img src={logo.src} alt="شعار" className="w-20 h-auto mx-auto mb-4" />
         </div>
 
         {/* Navigation Links */}
@@ -96,9 +96,10 @@ const DashboardSidebar = () => {
           className="flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-orange-400 to-orange-500 text-white font-semibold rounded-lg hover:from-orange-500 hover:to-orange-600 transition shadow-md hover:shadow-lg"
         >
           <LogOut className="w-5 h-5" />
-          <span>Logout</span>
+          <span>تسجيل الخروج</span>
         </Link>
       </aside>
+
     </>
   );
 };

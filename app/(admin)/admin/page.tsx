@@ -10,21 +10,21 @@ export default function AdminDashboardPage() {
 
   const stats = [
     {
-      title: "Total Kids",
+      title: "عدد الأطفال",
       value: "5",
       icon: Users,
       color: "bg-blue-500",
       lightColor: "bg-blue-50"
     },
     {
-      title: "Pending Requests",
+      title: "طلبات التسجيل",
       value: "2",
       icon: Mail,
       color: "bg-orange-500",
       lightColor: "bg-orange-50"
     },
     {
-      title: "Active This Week",
+      title: "اجمالي الحسابات النشطة",
       value: "3",
       icon: Calendar,
       color: "bg-teal-500",
@@ -37,49 +37,49 @@ export default function AdminDashboardPage() {
       icon: Mail,
       iconBg: "bg-orange-100",
       iconColor: "text-orange-600",
-      text: "New request received from Sarah Johnson",
-      time: "2 minutes ago"
+      text: "طلب تسجيل جديد من أسامة بن مرخي",
+      time: "قبل 2 ساعات"
     },
     {
       icon: UserPlus,
       iconBg: "bg-blue-100",
       iconColor: "text-blue-600",
-      text: "Kid profile updated: Emma Wilson",
-      time: "1 hour ago"
+      text: "طفل جديد مسجل بنجاح",
+      time: "قبل ساعة"
     },
     {
       icon: Mail,
       iconBg: "bg-orange-100",
       iconColor: "text-orange-600",
-      text: "New request received from Michael Chen",
-      time: "3 hours ago"
+      text: "طلب تسجيل جديد من احمد بن علي",
+      time: "قبل ساعة"
     },
     {
       icon: FileText,
       iconBg: "bg-teal-100",
       iconColor: "text-teal-600",
-      text: "Monthly report generated successfully",
-      time: "1 day ago"
+      text: "تم تحديث ملف الطفل بنجاح",
+      time: "قبل 1 يوم"
     }
   ]
 
   const quickActions = [
     {
-      title: "Add New Kid",
+      title: "اضافة طفل جديد",
       icon: UserPlus,
       color: "bg-blue-500",
       lightColor: "bg-blue-50",
       onClick: () => setIsAddKidModalOpen(true)
     },
     {
-      title: "Review Requests",
+      title: "طلبات التسجيل",
       icon: Mail,
       color: "bg-orange-500",
       lightColor: "bg-orange-50",
       href: "/admin/kids"
     },
     {
-      title: "Kids List",
+      title: "قائمة الأطفال",
       icon: Users,
       color: "bg-teal-500",
       lightColor: "bg-teal-50",
@@ -114,7 +114,7 @@ export default function AdminDashboardPage() {
       <div className="grid md:grid-cols-2 gap-8">
         {/* Recent Notifications */}
         <div className="bg-white rounded-2xl p-6 shadow-md">
-          <h2 className="text-2xl font-bold text-gray-800 mb-6">Recent Notifications</h2>
+          <h2 className="text-2xl font-bold text-gray-800 mb-6">التنبيهات الحديثة</h2>
           <div className="space-y-4">
             {notifications.map((notification, index) => (
               <div key={index} className="flex items-start gap-3 hover:bg-gray-50 p-3 rounded-lg transition cursor-pointer">
@@ -132,7 +132,7 @@ export default function AdminDashboardPage() {
 
         {/* Quick Actions */}
         <div className="bg-white rounded-2xl p-6 shadow-md">
-          <h2 className="text-2xl font-bold text-gray-800 mb-6">Quick Actions</h2>
+          <h2 className="text-2xl font-bold text-gray-800 mb-6">اجراءات سريعة</h2>
           <div className="grid grid-cols-2 gap-4">
             {quickActions.map((action, index) => {
               if (action.onClick) {

@@ -15,23 +15,23 @@ export default function GameDetailPage() {
       path: "/games/bunny-adventure/index.html",
     },
     "memory-match": {
-      title: "Memory Match",
+      title: "لعبة الذاكرة",
       path: "/games/memory-match/index.html",
     },
     "say-it-right": {
-      title: "Say it Right",
+      title: "انطقها بشكل صحيح",
       path: "/games/say-it-right/index.html",
     },
     "spelling-bee": {
-      title: "Spelling Bee",
+      title: "مسابقة التهجئة",
       path: "/games/spelling-bee/index.html",
     },
     "grammar-quest": {
-      title: "Grammar Quest",
+      title: "مغامرة القواعد",
       path: "/games/grammar-quest/index.html",
     },
     "vocab-builder": {
-      title: "Vocab Builder",
+      title: "بناء المفردات",
       path: "/games/vocab-builder/index.html",
     },
   };
@@ -41,7 +41,7 @@ export default function GameDetailPage() {
   if (!game) {
     return (
       <div className="flex items-center justify-center h-screen text-xl font-semibold text-gray-700">
-        Game not found 🚫
+        لعبة غير متاحة
       </div>
     );
   }
@@ -49,13 +49,13 @@ export default function GameDetailPage() {
   return (
     <div className="fixed inset-0 z-50 flex flex-col bg-gradient-to-br from-blue-100 to-teal-50">
       {/* Header */}
-      <div className="flex justify-between items-center bg-white/90 backdrop-blur-sm p-4 shadow-md">
+      <div className="flex justify-between items-center bg-white/90 backdrop-blur-sm p-4 shadow-md flex-row-reverse">
         <h1 className="text-2xl font-bold text-gray-800">{game.title}</h1>
         <Link
           href="/dashboard/games"
           className="px-4 py-2 bg-gradient-to-r from-orange-400 to-orange-500 text-white rounded-full font-semibold hover:scale-105 transition-transform"
         >
-          ⬅ Back
+          → رجوع 
         </Link>
       </div>
 

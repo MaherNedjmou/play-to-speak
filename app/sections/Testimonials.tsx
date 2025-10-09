@@ -63,7 +63,7 @@ const Testimonials = () => {
             <div className='flex-1 bg-gray-50 rounded-2xl p-8 text-center'>
                 {/* Testimonial Text */}
                 <p className='text-gray-700 leading-relaxed text-2sm mb-4 italic'>
-                    "{testimonials[currentIndex].text}"
+                    &quot;{testimonials[currentIndex].text}&quot;
                 </p>
                 {/* Name & Role */}
                 <h3 className='text-xl font-bold text-gray-800 mb-1'>

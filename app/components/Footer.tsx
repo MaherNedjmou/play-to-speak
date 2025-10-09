@@ -58,7 +58,8 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-right gap-6">
           <p className="text-sm text-slate-200">
-            © 2025 منصة ألعب لأتكلم. جميع الحقوق محفوظة.
+            © 2025 منصة ألعب لأتكلم. جميع الحقوق محفوظة . 
+            تم تطوير المنصة من طرف <Link href={"https://www.linkedin.com/in/mahernedjmou"} target="_blank" className="hover:text-cyan-300 transition-colors">Maher Nedjmou</Link>
           </p>
 
           {/* Scroll to Top */}

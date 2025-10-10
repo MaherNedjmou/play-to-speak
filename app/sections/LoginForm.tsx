@@ -8,8 +8,8 @@ import { useRouter } from "next/navigation"
 const LoginForm = () => {
   // Mock users for demonstration purposes
   const mockUsers = [
-    { email: "admin@example.com", password: "1234", role: "admin" },
-    { email: "kid@example.com", password: "1234", role: "kid" },
+    { email: "admin@gmail.com", password: "1234", role: "admin" },
+    { email: "kid@gmail.com", password: "1234", role: "kid" },
   ]
 
   const [formData, setFormData] = useState({ email: "", password: "" })
@@ -125,8 +125,8 @@ const LoginForm = () => {
       <div className="max-w-7xl mx-auto mt-8 text-sm text-gray-500">
         <p>استخدم الحسابات التجريبية التالية لتسجيل الدخول:</p>
         <ul className="list-disc list-inside">
-          <li>المسؤول: <span className="font-semibold">admin@example.com</span> / <span className="font-semibold">1234</span></li>
-          <li>الطفل: <span className="font-semibold">kid@example.com</span> / <span className="font-semibold">1234</span></li>
+          <li>المسؤول: <span className="font-semibold">admin@gmail.com</span> / <span className="font-semibold">1234</span></li>
+          <li>الطفل: <span className="font-semibold">kid@gmail.com</span> / <span className="font-semibold">1234</span></li>
         </ul>
       </div>
     </section>

@@ -38,7 +38,7 @@ const Page = () => {
     },
     {
       icon: Gamepad2,
-      label: "الألعاب المكتملة",
+      label: "الألعاب المجربة",
       description: "مجموع الجلسات",
       value: 5,
       bgColor: "bg-orange-100",

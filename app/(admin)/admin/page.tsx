@@ -38,21 +38,21 @@ export default function AdminDashboardPage() {
       iconBg: "bg-orange-100",
       iconColor: "text-orange-600",
       text: "طلب تسجيل جديد من أسامة بن مرخي",
-      time: "قبل 2 ساعات"
+      time: "قبل 2 ساعة"
     },
     {
       icon: UserPlus,
       iconBg: "bg-blue-100",
       iconColor: "text-blue-600",
       text: "طفل جديد مسجل بنجاح",
-      time: "قبل ساعة"
+      time: "قبل 1 ساعة"
     },
     {
       icon: Mail,
       iconBg: "bg-orange-100",
       iconColor: "text-orange-600",
       text: "طلب تسجيل جديد من احمد بن علي",
-      time: "قبل ساعة"
+      time: "قبل 1 ساعة"
     },
     {
       icon: FileText,

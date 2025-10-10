@@ -7,7 +7,7 @@ export default function DashboardPage() {
   const kidName = "أحمد"
 
   const recentGames = [
-    { id: 1, name: "مستكشف الكلمات", icon: "📚", iconBg: "bg-teal-100" },
+    { id: 1, name: "مغامرة ارنوبة", icon: "🌲", iconBg: "bg-teal-100" },
     { id: 2, name: "مطابقة الذاكرة", icon: "🧩", iconBg: "bg-blue-100" },
     { id: 3, name: "قلها صح", icon: "🗣️", iconBg: "bg-orange-100" }
   ]

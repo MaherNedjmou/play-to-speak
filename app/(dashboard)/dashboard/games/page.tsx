@@ -23,7 +23,7 @@ const Page = () => {
     },
     {
       id: 3,
-      title: "انطقها بشكل صحيح",
+      title: "قلها صح",
       description: "كرر الكلمات لتدريب مهارات النطق لديك!",
       image: "",
       route: "/dashboard/games/say-it-right"

@@ -29,7 +29,7 @@ const AdminSidebar = () => {
       <button
         onClick={toggleSidebar}
         className="lg:hidden fixed top-4 right-4 z-50 p-2 bg-cyan-500 text-white rounded-lg shadow-lg hover:bg-cyan-600 transition"
-        aria-label="Toggle menu"
+        aria-label="فتح القائمة"
       >
         {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
       </button>
@@ -49,12 +49,12 @@ const AdminSidebar = () => {
           w-64 bg-gradient-to-b from-teal-200 to-teal-400
           h-screen shadow-2xl flex flex-col p-6
           transform transition-transform duration-300 ease-in-out
-          ${isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
+          ${isOpen ? "translate-x-0" : "translate-x-full lg:translate-x-0"}
         `}
       >
         {/* Logo / Title */}
         <div className="mb-10">
-          <img src={logo.src} alt="Logo" className="w-20 h-auto mx-auto mb-4" />
+          <img src={logo.src} alt="شعار" className="w-20 h-auto mx-auto mb-4" />
         </div>
 
         {/* Navigation Links */}
@@ -70,7 +70,7 @@ const AdminSidebar = () => {
                 onClick={closeSidebar}
                 className={`
                   flex items-center gap-3 px-4 py-3 rounded-lg 
-                  transition font-medium group relative
+                  transition font-medium group relative 
                   ${
                     isActive
                       ? "text-cyan-600 bg-white shadow-md hover:scale-105 hover:shadow-lg"

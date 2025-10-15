@@ -29,7 +29,7 @@ const Founder = () => {
               الأساليب العلمية والجلسات العلاجية التفاعلية الممتعة التي تساعد الأطفال على النمو في
               الثقة والتواصل والفرح.
             </p>
-            <button className='bg-white hover:bg-coral-400 hover:text-orange-600 hover:cursor-pointer text-slate-700 px-8 py-3 rounded-full font-semibold transition-all duration-300 flex items-center gap-2 group shadow-lg hover:shadow-xl transform hover:scale-105'>
+            <button className='bg-white hover:bg-coral-400 hover:text-orange-600 hover:cursor-pointer text-slate-700 px-8 py-3 rounded-full font-semibold transition-all duration-300 flex items-center gap-2 group shadow-lg hover:shadow-xl transform hover:scale-105 flex-row-reverse'>
               <span className='transform group-hover:-translate-x-1 transition-transform'>←</span>
               اقرأ المزيد
             </button>

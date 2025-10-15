@@ -14,9 +14,9 @@ export default function GameDetailPage() {
       title: "مغامرة أرنوبة",
       path: "/games/bunny-adventure/index.html",
     },
-    "memory-match": {
-      title: "لعبة الذاكرة",
-      path: "/games/memory-match/index.html",
+    "parrot-toto": {
+      title: "الببغاء توتو وميمي يتعلمان معا",
+      path: "/games/parrot-toto/index.html",
     },
     "say-it-right": {
       title: "انطقها بشكل صحيح",

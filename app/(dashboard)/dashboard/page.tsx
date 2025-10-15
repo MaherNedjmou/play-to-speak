@@ -33,7 +33,7 @@ export default function DashboardPage() {
     {
       id: 3, 
       title: "وفقك الله!",
-      message:"كلامك يحقق النجاح. تحقق النجاح!"
+      message:"كلامك يحقق النجاح.استمر يا بطل!"
     },
     {
       id: 4, 
@@ -57,7 +57,7 @@ export default function DashboardPage() {
   return (
     <div className="p-4 md:p-8 bg-gray-50 max-w-7xl mx-auto relative">
       
-      {/* Welcome Banner - ENHANCED */}
+      {/* Welcome Banner */}
       <div className="bg-gradient-to-r from-teal-500 to-teal-400 rounded-3xl p-6 mb-8 shadow-lg relative overflow-hidden">
         <div className="flex justify-between items-center relative z-10">
           <div className="flex items-center gap-4 w-full">
@@ -139,7 +139,7 @@ export default function DashboardPage() {
               <div className="w-10 h-10 bg-gray-50 rounded-lg flex items-center justify-center text-white">
                 <Gamepad2 className="w-5 h-5 text-orange-500" />
               </div>
-              <span className="font-semibold text-gray-700">الألعاب المُلعوبة</span>
+              <span className="font-semibold text-gray-700">الألعاب المجربة</span>
             </div>
             <span className="text-2xl font-bold text-orange-600">{profileInfo.gamesPlayed}</span>
           </div>

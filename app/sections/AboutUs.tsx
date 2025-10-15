@@ -10,7 +10,6 @@ const Section = () => {
           {/* Title */}
           <h1 className="text-4xl font-bold text-orange-500 mb-12 relative inline-block">
             من نحن
-            <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-orange-600 rounded-full"></div>
           </h1>
 
           {/* Content */}

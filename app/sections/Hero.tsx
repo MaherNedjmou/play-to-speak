@@ -40,7 +40,7 @@ const Hero = () => {
   return (
     <>
       <section className='relative flex flex-col items-center justify-start min-h-screen text-center p-4 pt-16 pb-32' style={{ backgroundImage: `url(${hero_kids.src})`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
-        <h1 className='text-4xl lg:text-6xl font-bold mb-4 text-gray-800'>نساعد كل طفل في إيجاد صوته</h1>
+        <h1 className='text-4xl lg:text-6xl font-bold mb-4 text-gray-800'>نساعد كل طفل ليتكلم</h1>
         <p className='text-lg mb-8 text-gray-600'>جلسات علاجية ممتعة وفعّالة، تعتمد على أحدث الأساليب العلمية</p>
         <Link
           href="/register"

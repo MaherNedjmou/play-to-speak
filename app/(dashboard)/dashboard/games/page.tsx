@@ -1,7 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { Gamepad2 } from 'lucide-react';
-import bunny_adventure_img from '@/public/games/bunny-adventure/assets/start_bg.png';
+import bunny_adventure_img from '@/public/start_bg.png';
+import mimi from '@/public/mimi.jpg';
 
 const Page = () => {
   const games = [
@@ -16,10 +17,10 @@ const Page = () => {
     },
     {
       id: 2,
-      title: "لعبة الذاكرة",
-      description: "اربط الصور بالأصوات لتعزيز ذاكرتك!",
-      image: "",
-      route: "/dashboard/games/memory-match"
+      title: "الببغاء توتو وميمي يتعلمان معا",
+      description: "انضم إلى توتو وميمي في مغامرة تعليمية ممتعة!",
+      image: mimi,
+      route: "/dashboard/games/parrot-toto"
     },
     {
       id: 3,

@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import { MessageCircle, Calendar, Search, Gamepad2, Target } from "lucide-react";
+import { MessageCircle, Calendar, Search, Gamepad2, Target, Users } from "lucide-react";
 import Link from "next/link";
 
 const services = [
@@ -50,7 +50,24 @@ const services = [
     bgColor: "bg-teal-50",
     iconColor: "text-teal-600"
   },
+  {
+    icon: Users,
+    title: "برامج تدريب للأولياء",
+    desc: `في "ألعب لأتكلم" نؤمن أن العلاج الحقيقي لا يحدث فقط داخل الجلسة، بل يمتد إلى كل لحظة في حياة الطفل.
+لهذا أطلقنا برامج دعم وتدريب خاصة للأهل، لنمنحكم الأدوات والمعرفة لتصبحوا شركاء فاعلين في تنمية مهارات النطق واللغة لطفلكم.`,
+    list: [
+      "تحفيز النطق واللغة أثناء اللعب اليومي",
+      "طرق التعامل الإيجابي مع صعوبات التواصل",
+      "تصميم بيئة منزلية غنية بالكلام والتفاعل",
+      "مهارات المتابعة والتعزيز بين الجلسات العلاجية",
+      "فهم المراحل الطبيعية لتطور اللغة وتوقعاتها"
+    ],
+    color: "from-yellow-400 to-amber-500",
+    bgColor: "bg-yellow-50",
+    iconColor: "text-yellow-600"
+  },
 ];
+
 
 export default function ServicesSection() {
   return (
@@ -105,7 +122,7 @@ export default function ServicesSection() {
                   {service.list.map((item, i) => (
                     <motion.li
                       key={i}
-                      className={`flex items-center justify-end gap-2 text-gray-700 ${service.bgColor} rounded-lg p-2`}
+                      className={`flex items-center justify-end gap-2 text-gray-700 ${service.bgColor} rounded-lg p-2 flex-row-reverse`}
                       initial={{ opacity: 0, x: -20 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: idx * 0.15 + i * 0.1 }}

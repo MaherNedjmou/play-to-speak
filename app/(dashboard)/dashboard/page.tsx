@@ -8,7 +8,7 @@ export default function DashboardPage() {
 
   const recentGames = [
     { id: 1, name: "مغامرة ارنوبة", icon: "🌲", iconBg: "bg-teal-100" },
-    { id: 2, name: "مطابقة الذاكرة", icon: "🧩", iconBg: "bg-blue-100" },
+    { id: 2, name: "الببغاء توتو وميمي يتعلمان معا", icon: "🦜", iconBg: "bg-blue-100" },
     { id: 3, name: "قلها صح", icon: "🗣️", iconBg: "bg-orange-100" }
   ]
 

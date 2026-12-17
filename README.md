@@ -8,11 +8,6 @@ The platform brings together information for parents, child-focused learning gam
   <img src="public/logo.png" alt="Play to Speak logo" width="150" />
 </p>
 
-<p align="center">
-  <a href="https://play-to-speak.vercel.app">Live Website</a>
-  ·
-  <a href="https://github.com/MaherNedjmou/play-to-speak">GitHub Repository</a>
-</p>
 
 ## Overview
 
@@ -44,8 +39,6 @@ The services presented on the website include:
 - Individual and group sessions.
 - Parent guidance and home-practice support.
 
-*The website is an informational platform; it does not replace assessment or treatment by qualified healthcare and speech-language professionals.*
-
 ### Play-Based Learning
 
 The platform presents educational activities designed to make practice more engaging for children, including:
@@ -59,10 +52,6 @@ The games area includes experiences such as:
 
 - **Bunny Adventure (مغامرة أرنوبة)**
 - **Parrot Toto and Mimi (الببغاء توتو وميمي يتعلمان معًا)**
-- **Say It Right (قلها صح)**
-- **Spelling Bee (مسابقة التهجئة)**
-- **Grammar Quest (مغامرة القواعد)**
-- **Vocabulary Builder (بناء المفردات)**
 
 ### Child Dashboard
 
@@ -79,7 +68,6 @@ The games area includes experiences such as:
 - Quick actions to add a child and access child records.
 - Dedicated area for managing children and registration requests.
 
-> **Implementation note:** Some dashboard values, child profiles, and notification entries currently use sample data in the frontend. The repository should be treated as a project implementation/demo, not as a production clinical record or appointment-management system.
 
 ## Tech Stack
 
